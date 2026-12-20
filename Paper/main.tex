@@ -24,7 +24,17 @@
 \author{Taoyu Zhu}
 \date{20 December 2026}
 \begin{document}
-\maketitle
+\begin{center}
+ {\LARGE The Alter--Curtz--Kubota conjecture\\[2pt]from the BSD rank formula\par}
+ \vspace{9pt}
+ {\large Taoyu Zhu\textsuperscript{1,2}\par}
+ \vspace{7pt}
+ {\small\textsuperscript{1}Biomedical Pioneering Innovation Center (BIOPIC), Peking University,\\
+ Beijing 100871, China\\
+ \textsuperscript{2}Ourproof\par}
+ \vspace{5pt}
+ {\small 20 December 2026\par}
+\end{center}
 \begin{abstract}
 Every positive integer congruent to $5$, $6$ or $7$ modulo $8$ is the area of a right triangle with positive rational sides. We deduce this assertion from the one-point case of Theorem~1.3 of the December 2026 OpenAI preprint on the Birch and Swinnerton-Dyer conjecture. The root number forces a central zero on each relevant squarefree twist of $y^2=x^3-x$. We formalise the deduction in Lean, using the rank formula proved in the accompanying OpenAI development. The resulting theorem takes only the integer and its residue condition as inputs. We also give the classical argument via Tunnell's counts.
 \end{abstract}
@@ -210,7 +220,7 @@ Theorem in \texttt{ACK} & Conclusion and external inputs\\\midrule
 \paragraph{Reproduction and scope.} Both builds adapt the same 38 analytic modules from~\cite{Family}. The separate Lean 4.36.0 build (Mathlib \texttt{fc4f59e577fe}) stops at \texttt{ack\_from\_universal}, with the rank formula as an argument. Only the root-number proof is formalised end to end. For Section~\ref{sec:counts} we checked the local obstructions and~\eqref{eq:balance}, but the implication $B(d)=0\Rightarrow L(E_d,1)=0$ remains an input to the counting argument. The root-number proof does not use it.
 
 \section*{Acknowledgements}
-The author thanks the contributors to~\cite{OAI,Family} for making their formal proofs available, and GFRIEND for the music and encouragement that accompanied this work.
+The author thanks the contributors to the \href{https://www.goldbach.tech/}{Goldbach Open Conjecture Platform} and the Zhihu AI4S Community. On a personal note, the author is grateful to Sowon, Yerin, Eunha, Yuju, SinB and Umji of GFRIEND for eleven years of companionship through their music.
 \begin{thebibliography}{9}\small
 \bibitem{ACK} R. Alter, T. B. Curtz and K. K. Kubota, Remarks and results on congruent numbers, \emph{Proceedings of the Third Southeastern Conference on Combinatorics, Graph Theory and Computing}, Florida Atlantic University, Boca Raton, 1972, 27--35.
 \bibitem{BirchStephens} B. J. Birch and N. M. Stephens, The parity of the rank of the Mordell-Weil group, \emph{Topology} \textbf{5} (1966), 295--299. \href{https://doi.org/10.1016/0040-9383(66)90021-8}{doi:10.1016/0040-9383(66)90021-8}.

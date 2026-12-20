@@ -1,6 +1,9 @@
 # The Alter–Curtz–Kubota conjecture from the BSD rank formula
 
-**Taoyu Zhu · 20 December 2026**
+**Taoyu Zhu** · 20 December 2026
+
+1. Biomedical Pioneering Innovation Center (BIOPIC), Peking University, Beijing 100871, China
+2. Ourproof
 
 [Paper (PDF)](Paper/main.pdf) · [LaTeX](Paper/main.tex) · [Final Lean theorem](Native434/Native/Proof.lean) · [Build instructions](Native434/README.md) · [Verification records](Verification/native434/README.md)
 
@@ -42,7 +45,11 @@ python3 -I -B Verification/replay436/verify.py --project Lean
 
 These commands check the files and transcripts; they do **not** run Lean. For a source replay, follow [Native434](Native434/README.md). No official Comparator or second kernel verification is claimed. To compile the paper, run `cd Paper && latexmk -pdf -halt-on-error -interaction=nonstopmode main.tex`.
 
-The paper discloses AI assistance and thanks **GFRIEND**. [Neroli Scientific Writing](https://github.com/Nero-17/neroli-scientific-writing/tree/30754386c9c58ad5e8f6fe9639bd3e38df348c15) guided the manuscript. [Nero-Lean](https://github.com/Nero-17/Nero-Lean/tree/18275034af1c8d8142f03514ddb24e9cce0b3839) was used to audit a selected dependency graph, separately from Lean's proof checking.
+The paper discloses AI assistance. [Neroli Scientific Writing](https://github.com/Nero-17/neroli-scientific-writing/tree/30754386c9c58ad5e8f6fe9639bd3e38df348c15) guided the manuscript. [Nero-Lean](https://github.com/Nero-17/Nero-Lean/tree/18275034af1c8d8142f03514ddb24e9cce0b3839) was used to audit a selected dependency graph, separately from Lean's proof checking.
+
+## Acknowledgements
+
+The author thanks the contributors to the [Goldbach Open Conjecture Platform](https://www.goldbach.tech/) and the Zhihu AI4S Community. On a personal note, the author is grateful to Sowon, Yerin, Eunha, Yuju, SinB and Umji of GFRIEND for eleven years of companionship through their music.
 
 ## Reuse
 
