@@ -1,0 +1,4 @@
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+start 2026-12-20T03:57:10Z verified prior 14694 ready 0 pool 24 cap 15000
+FINISH 2026-12-20T03:57:10Z 14694 of 14694 seconds 5.4 failures []
+UPSTREAM TARGET BUILT. Final signature and axiom checks are separate.

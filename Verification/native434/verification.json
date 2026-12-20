@@ -1,0 +1,49 @@
+{
+  "entry": "ACK.alter_curtz_kubota",
+  "commit": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+  "git_blobs_checked": 14694,
+  "source_bytes": 80121115,
+  "attempts": 14694,
+  "previous_failed_attempts": [],
+  "nonempty_compiler_logs": [
+    "OAI.NumberTheory.BSD.RADCOM.C07.B.Switch.Proof"
+  ],
+  "total_module_elapsed_seconds_not_cpu_time": 54416.928,
+  "artifacts": {
+    ".olean": 14694,
+    ".olean.private": 14694,
+    ".olean.server": 14694,
+    ".ir": 14694,
+    ".ir.sig": 14694,
+    "consumer.olean": 53
+  },
+  "manifest_sha256": "18f72bb7d3afc456dd83e74920d3b16042fc09961a2cd010c477cd2366aa9c5e",
+  "audit_sha256": "0f785de78e84e2629bbe6738ea9f9898af0382884f50963cce05ff8e69ab4489",
+  "axioms": {
+    "WeierstrassCurve.Affine.Rat.weakBSD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ACK.adapt_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ACK.rank_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ACK.central_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ACK.alter_curtz_kubota": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

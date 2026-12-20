@@ -1,0 +1,10 @@
+WeierstrassCurve.Affine.Rat.weakBSD : ∀ (E : WeierstrassCurve.Affine ℚ) [WeierstrassCurve.IsElliptic E],
+  WeierstrassCurve.Affine.NumberField.WeakBSD E
+ACK.rank_formula : ACK.UniversalRankFormula
+ACK.alter_curtz_kubota : ∀ (n : ℕ),
+  n % 8 = 5 ∨ n % 8 = 6 ∨ n % 8 = 7 → ∃ a b c, 0 < a ∧ 0 < b ∧ 0 < c ∧ a ^ 2 + b ^ 2 = c ^ 2 ∧ a * b / 2 = ↑n
+'WeierstrassCurve.Affine.Rat.weakBSD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.adapt_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.rank_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.central_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.alter_curtz_kubota' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+{
+  "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "source_tree_lean_blobs": 9112,
+  "source_archive_sha256": "a8c019444a1edd6091d8416e492e218a311db340dafbea96c61c6dc358c28f05",
+  "cache_olean_files_matches": 8908,
+  "cache_manifest_sha256": "0d9698a1dfc8b7b6b5b6aada911f3641d07e9b8c043f191e85979ed27807adb6",
+  "linux_archive_sha256": "47bf4bbd78f70c2e9670598ab7124d92b6efb7330ff33e5fbb4030f6fd72e4e4",
+  "lean_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+  "method": "Compared .lean files against pinned Git tree and source archive; compared staged .olean files with the Mathlib cache and its packaged dependencies, not a rebuild of Mathlib."
+}

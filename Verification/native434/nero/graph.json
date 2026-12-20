@@ -1,0 +1,634 @@
+{
+  "scope": "Root-number route only. FinalAudit edges are acceptance checks, not proof calls.",
+  "acceptance": "Nero readiness concerns this declared graph only. It is not a proof.",
+  "allowed_assumptions": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "targets": [
+    "ACK.ack_from_universal",
+    "ACK.central_zero",
+    "ACK.alter_curtz_kubota",
+    "FinalAudit"
+  ],
+  "nodes": [
+    {
+      "id": "BSDTrackA.ECN_analytic",
+      "statement": "Odd squarefree twists: continuation and completed reflection.",
+      "status": "verified",
+      "deps": [],
+      "requires": [],
+      "provides": [
+        "checked:BSDTrackA.ECN_analytic"
+      ],
+      "assumptions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "input/Lean/family.lock.json + input/Lean/Audit.lean",
+      "evidence": "replay436 A-D + downstream434; stated implications only"
+    },
+    {
+      "id": "BSDTrackA.ECN_even_analytic",
+      "statement": "Twice an odd squarefree twist: continuation and reflection.",
+      "status": "verified",
+      "deps": [],
+      "requires": [],
+      "provides": [
+        "checked:BSDTrackA.ECN_even_analytic"
+      ],
+      "assumptions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "input/Lean/family.lock.json + input/Lean/Audit.lean",
+      "evidence": "replay436 A-D + downstream434; stated implications only"
+    },
+    {
+      "id": "ACK.completed_eq_ratio",
+      "statement": "Convert completed factors to the ratio normalization.",
+      "status": "verified",
+      "deps": [],
+      "requires": [],
+      "provides": [
+        "checked:ACK.completed_eq_ratio"
+      ],
+      "assumptions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "input/Lean/Bridge/Normalization.lean:10",
+      "evidence": "replay436 A-D + downstream434; stated implications only"
+    },
+    {
+      "id": "ACK.sign_odd",
+      "statement": "Match the odd character sign to signAt.",
+      "status": "verified",
+      "deps": [],
+      "requires": [],
+      "provides": [
+        "checked:ACK.sign_odd"
+      ],
+      "assumptions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "input/Lean/Bridge/Normalization.lean:25",
+      "evidence": "replay436 A-D + downstream434; stated implications only"
+    },
+    {
+      "id": "ACK.sign_twice_odd",
+      "statement": "Match the twice-odd sign to signAt.",
+      "status": "verified",
+      "deps": [],
+      "requires": [],
+      "provides": [
+        "checked:ACK.sign_twice_odd"
+      ],
+      "assumptions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "input/Lean/Bridge/Normalization.lean:31",
+      "evidence": "replay436 A-D + downstream434; stated implications only"
+    },
+    {
+      "id": "ACK.reflected",
+      "statement": "Reverse the reflection on the open strip.",
+      "status": "verified",
+      "deps": [
+        "ACK.completed_eq_ratio"
+      ],
+      "requires": [
+        "checked:ACK.completed_eq_ratio"
+      ],
+      "provides": [
+        "checked:ACK.reflected"
+      ],
+      "assumptions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "input/Lean/Bridge/Normalization.lean:38",
+      "evidence": "replay436 A-D + downstream434; stated implications only"
+    },
+    {
+      "id": "ACK.family_equation",
+      "statement": "SignedEquation, including positive scales and entire continuations.",
+      "status": "verified",
+      "deps": [
+        "BSDTrackA.ECN_analytic",
+        "BSDTrackA.ECN_even_analytic",
+        "ACK.reflected",
+        "ACK.sign_odd",
+        "ACK.sign_twice_odd"
+      ],
+      "requires": [
+        "checked:BSDTrackA.ECN_analytic",
+        "checked:BSDTrackA.ECN_even_analytic",
+        "checked:ACK.reflected",
+        "checked:ACK.sign_odd",
+        "checked:ACK.sign_twice_odd"
+      ],
+      "provides": [
+        "checked:ACK.family_equation"
+      ],
+      "assumptions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "input/Lean/Bridge/Family.lean:12",
+      "evidence": "replay436 A-D + downstream434; stated implications only"
+    },
+    {
+      "id": "ACK.zero_of_sign",
+      "statement": "Given a positive scale and signed equation, the target sign forces L 1 = 0.",
+      "status": "verified",
+      "deps": [],
+      "requires": [],
+      "provides": [
+        "checked:ACK.zero_of_sign"
+      ],
+      "assumptions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "input/Lean/ACK/Functional.lean:18",
+      "evidence": "replay436 A-D + downstream434; stated implications only"
+    },
+    {
+      "id": "ACK.central_zero",
+      "statement": "Squarefree d and Target d imply existence of an entire continuation vanishing at 1.",
+      "status": "verified",
+      "deps": [
+        "ACK.family_equation",
+        "ACK.zero_of_sign"
+      ],
+      "requires": [
+        "checked:ACK.family_equation",
+        "checked:ACK.zero_of_sign"
+      ],
+      "provides": [
+        "checked:ACK.central_zero"
+      ],
+      "assumptions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "input/Lean/Bridge/Family.lean:35",
+      "evidence": "replay436 A-D + downstream434; stated implications only"
+    },
+    {
+      "id": "ACK.residue_of_square",
+      "statement": "Removing square factors preserves the target residue.",
+      "status": "verified",
+      "deps": [],
+      "requires": [],
+      "provides": [
+        "checked:ACK.residue_of_square"
+      ],
+      "assumptions": [
+        "propext",
+        "Quot.sound"
+      ],
+      "source": "input/Lean/ACK/Reduction.lean:34",
+      "evidence": "replay436 A-D + downstream434; stated implications only"
+    },
+    {
+      "id": "ACK.reduce_to_squarefree",
+      "statement": "A proof for positive squarefree targets extends by square scaling.",
+      "status": "verified",
+      "deps": [
+        "ACK.residue_of_square"
+      ],
+      "requires": [
+        "checked:ACK.residue_of_square"
+      ],
+      "provides": [
+        "checked:ACK.reduce_to_squarefree"
+      ],
+      "assumptions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "input/Lean/ACK/Reduction.lean:53",
+      "evidence": "replay436 A-D + downstream434; stated implications only"
+    },
+    {
+      "id": "ACK.of_point",
+      "statement": "A rational point with nonzero ordinate gives a positive rational triangle.",
+      "status": "verified",
+      "deps": [],
+      "requires": [],
+      "provides": [
+        "checked:ACK.of_point"
+      ],
+      "assumptions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "input/Lean/ACK/Triangle.lean:17",
+      "evidence": "replay436 A-D + downstream434; stated implications only"
+    },
+    {
+      "id": "ACK.congruent_iff_point",
+      "statement": "For d positive the triangle criterion is equivalent to such a point.",
+      "status": "verified",
+      "deps": [
+        "ACK.of_point"
+      ],
+      "requires": [
+        "checked:ACK.of_point"
+      ],
+      "provides": [
+        "checked:ACK.congruent_iff_point"
+      ],
+      "assumptions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "input/Lean/ACK/Triangle.lean:41",
+      "evidence": "replay436 A-D + downstream434; stated implications only"
+    },
+    {
+      "id": "ACK.point_of_infinite",
+      "statement": "An infinite-order point yields coordinates with nonzero ordinate.",
+      "status": "verified",
+      "deps": [],
+      "requires": [],
+      "provides": [
+        "checked:ACK.point_of_infinite"
+      ],
+      "assumptions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "input/Lean/ACK/Curve.lean:45",
+      "evidence": "replay436 A-D + downstream434; stated implications only"
+    },
+    {
+      "id": "ACK.triangle_of_points",
+      "statement": "PointsFromVanishing plus an eligible central zero yields a triangle.",
+      "status": "verified",
+      "deps": [
+        "ACK.point_of_infinite",
+        "ACK.congruent_iff_point"
+      ],
+      "requires": [
+        "checked:ACK.point_of_infinite",
+        "checked:ACK.congruent_iff_point"
+      ],
+      "provides": [
+        "checked:ACK.triangle_of_points"
+      ],
+      "assumptions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "input/Lean/ACK/Main.lean:44",
+      "evidence": "replay436 A-D + downstream434; stated implications only"
+    },
+    {
+      "id": "ACK.ack_of_points",
+      "statement": "PointsFromVanishing and SignedEquation imply the target conclusion.",
+      "status": "verified",
+      "deps": [
+        "ACK.reduce_to_squarefree",
+        "ACK.zero_of_sign",
+        "ACK.triangle_of_points"
+      ],
+      "requires": [
+        "checked:ACK.reduce_to_squarefree",
+        "checked:ACK.zero_of_sign",
+        "checked:ACK.triangle_of_points"
+      ],
+      "provides": [
+        "checked:ACK.ack_of_points"
+      ],
+      "assumptions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "input/Lean/ACK/Main.lean:51",
+      "evidence": "replay436 A-D + downstream434; stated implications only"
+    },
+    {
+      "id": "ACK.IsContinuation.eventuallyEq_nhdsNE",
+      "statement": "The meromorphic and entire continuations agree as punctured germs.",
+      "status": "verified",
+      "deps": [],
+      "requires": [],
+      "provides": [
+        "checked:ACK.IsContinuation.eventuallyEq_nhdsNE"
+      ],
+      "assumptions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "input/Lean/ACK/Analytic.lean:24",
+      "evidence": "replay436 A-D + downstream434; stated implications only"
+    },
+    {
+      "id": "ACK.curve_elliptic",
+      "statement": "The congruent-number curve is elliptic for positive d.",
+      "status": "verified",
+      "deps": [],
+      "requires": [],
+      "provides": [
+        "checked:ACK.curve_elliptic"
+      ],
+      "assumptions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "input/Lean/ACK/Curve.lean:16",
+      "evidence": "replay436 A-D + downstream434; stated implications only"
+    },
+    {
+      "id": "ACK.rank_of_zero",
+      "statement": "With RankFormula, a central zero implies positive rank.",
+      "status": "verified",
+      "deps": [
+        "ACK.curve_elliptic",
+        "ACK.IsContinuation.eventuallyEq_nhdsNE"
+      ],
+      "requires": [
+        "checked:ACK.curve_elliptic",
+        "checked:ACK.IsContinuation.eventuallyEq_nhdsNE"
+      ],
+      "provides": [
+        "checked:ACK.rank_of_zero"
+      ],
+      "assumptions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "input/Lean/ACK/Analytic.lean:41",
+      "evidence": "replay436 A-D + downstream434; stated implications only"
+    },
+    {
+      "id": "ACK.infinite_of_rank",
+      "statement": "Positive finrank gives an infinite-order point.",
+      "status": "verified",
+      "deps": [],
+      "requires": [],
+      "provides": [
+        "checked:ACK.infinite_of_rank"
+      ],
+      "assumptions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "input/Lean/ACK/Curve.lean:25",
+      "evidence": "replay436 A-D + downstream434; stated implications only"
+    },
+    {
+      "id": "ACK.points_of_bsd",
+      "statement": "RankFormula implies PointsFromVanishing.",
+      "status": "verified",
+      "deps": [
+        "ACK.infinite_of_rank",
+        "ACK.rank_of_zero"
+      ],
+      "requires": [
+        "checked:ACK.infinite_of_rank",
+        "checked:ACK.rank_of_zero"
+      ],
+      "provides": [
+        "checked:ACK.points_of_bsd"
+      ],
+      "assumptions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "input/Lean/ACK/Main.lean:27",
+      "evidence": "replay436 A-D + downstream434; stated implications only"
+    },
+    {
+      "id": "ACK.ack_of_bsd",
+      "statement": "RankFormula and SignedEquation imply the target conclusion.",
+      "status": "verified",
+      "deps": [
+        "ACK.ack_of_points",
+        "ACK.points_of_bsd"
+      ],
+      "requires": [
+        "checked:ACK.ack_of_points",
+        "checked:ACK.points_of_bsd"
+      ],
+      "provides": [
+        "checked:ACK.ack_of_bsd"
+      ],
+      "assumptions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "input/Lean/ACK/Main.lean:59",
+      "evidence": "replay436 A-D + downstream434; stated implications only"
+    },
+    {
+      "id": "ACK.ack_from_rank",
+      "statement": "RankFormula implies the target conclusion.",
+      "status": "verified",
+      "deps": [
+        "ACK.ack_of_bsd",
+        "ACK.family_equation"
+      ],
+      "requires": [
+        "checked:ACK.ack_of_bsd",
+        "checked:ACK.family_equation"
+      ],
+      "provides": [
+        "checked:ACK.ack_from_rank"
+      ],
+      "assumptions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "input/Lean/Bridge/Family.lean:46",
+      "evidence": "replay436 A-D + downstream434; stated implications only"
+    },
+    {
+      "id": "ACK.specialize_rank",
+      "statement": "UniversalRankFormula implies RankFormula.",
+      "status": "verified",
+      "deps": [],
+      "requires": [],
+      "provides": [
+        "checked:ACK.specialize_rank"
+      ],
+      "assumptions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "input/Lean/ACK/Main.lean:16",
+      "evidence": "replay436 A-D + downstream434; stated implications only"
+    },
+    {
+      "id": "ACK.ack_from_universal",
+      "statement": "Given the explicit universal rank formula, each target n has a rational triangle.",
+      "status": "verified",
+      "deps": [
+        "ACK.ack_from_rank",
+        "ACK.specialize_rank"
+      ],
+      "requires": [
+        "checked:ACK.ack_from_rank",
+        "checked:ACK.specialize_rank"
+      ],
+      "provides": [
+        "checked:ACK.ack_from_universal"
+      ],
+      "assumptions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "input/Lean/Bridge/Family.lean:50",
+      "evidence": "replay436 A-D + downstream434; stated implications only"
+    },
+    {
+      "id": "WeierstrassCurve.Affine.Rat.weakBSD",
+      "statement": "Weak BSD over Q from the pinned genuine OAI solution.",
+      "status": "verified",
+      "deps": [],
+      "requires": [],
+      "provides": [
+        "checked:WeierstrassCurve.Affine.Rat.weakBSD"
+      ],
+      "assumptions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "input/WeakBSD.lean:96"
+    },
+    {
+      "id": "ACK.adapt_order",
+      "statement": "The explicit BSD input implies UniversalRankFormula by cast compatibility.",
+      "status": "verified",
+      "deps": [],
+      "requires": [],
+      "provides": [
+        "checked:ACK.adapt_order"
+      ],
+      "assumptions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "input/Native/Adapter.lean:7"
+    },
+    {
+      "id": "ACK.rank_formula",
+      "statement": "UniversalRankFormula without a BSD parameter.",
+      "status": "verified",
+      "deps": [
+        "WeierstrassCurve.Affine.Rat.weakBSD",
+        "ACK.adapt_order"
+      ],
+      "requires": [
+        "checked:WeierstrassCurve.Affine.Rat.weakBSD",
+        "checked:ACK.adapt_order"
+      ],
+      "provides": [
+        "checked:ACK.rank_formula"
+      ],
+      "assumptions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "input/Native/Proof.lean:7"
+    },
+    {
+      "id": "ACK.alter_curtz_kubota",
+      "statement": "∀ n : ℕ, (n % 8 = 5 ∨ n % 8 = 6 ∨ n % 8 = 7) → ∃ a b c : ℚ, 0 < a ∧ 0 < b ∧ 0 < c ∧ a^2 + b^2 = c^2 ∧ a*b/2 = (n : ℚ)",
+      "status": "verified",
+      "deps": [
+        "ACK.ack_from_universal",
+        "ACK.rank_formula"
+      ],
+      "requires": [
+        "checked:ACK.ack_from_universal",
+        "checked:ACK.rank_formula"
+      ],
+      "provides": [
+        "checked:ACK.alter_curtz_kubota"
+      ],
+      "assumptions": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "source": "input/Native/Proof.lean:11",
+      "expected_quantifiers": [
+        "forall:n",
+        "exists:a",
+        "exists:b",
+        "exists:c"
+      ],
+      "quantifiers": [
+        "forall:n",
+        "exists:a",
+        "exists:b",
+        "exists:c"
+      ],
+      "witnesses": {
+        "a": "ACK.ack_from_universal rank_formula h",
+        "b": "ACK.ack_from_universal rank_formula h",
+        "c": "ACK.ack_from_universal rank_formula h"
+      }
+    },
+    {
+      "id": "FinalAudit",
+      "statement": "Five named axiom inventories plus a successful independent expanded example.",
+      "status": "verified",
+      "deps": [
+        "WeierstrassCurve.Affine.Rat.weakBSD",
+        "ACK.adapt_order",
+        "ACK.rank_formula",
+        "ACK.central_zero",
+        "ACK.alter_curtz_kubota"
+      ],
+      "requires": [
+        "checked:WeierstrassCurve.Affine.Rat.weakBSD",
+        "checked:ACK.adapt_order",
+        "checked:ACK.rank_formula",
+        "checked:ACK.central_zero",
+        "checked:ACK.alter_curtz_kubota"
+      ],
+      "provides": [
+        "checked:FinalAudit"
+      ],
+      "assumptions": [],
+      "source": "input/FinalAudit.lean:3-16",
+      "expected_type": "∀ n : ℕ, (n % 8 = 5 ∨ n % 8 = 6 ∨ n % 8 = 7) → ∃ a b c : ℚ, 0 < a ∧ 0 < b ∧ 0 < c ∧ a^2 + b^2 = c^2 ∧ a*b/2 = (n : ℚ)",
+      "lean_type": "∀ n : ℕ, (n % 8 = 5 ∨ n % 8 = 6 ∨ n % 8 = 7) → ∃ a b c : ℚ, 0 < a ∧ 0 < b ∧ 0 < c ∧ a^2 + b^2 = c^2 ∧ a*b/2 = (n : ℚ)"
+    }
+  ]
+}

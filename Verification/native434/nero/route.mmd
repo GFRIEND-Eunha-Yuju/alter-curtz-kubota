@@ -1,0 +1,67 @@
+flowchart TD
+  n0["BSDTrackA.ECN_analytic (verified)"]:::verified
+  n1["BSDTrackA.ECN_even_analytic (verified)"]:::verified
+  n2["ACK.completed_eq_ratio (verified)"]:::verified
+  n3["ACK.sign_odd (verified)"]:::verified
+  n4["ACK.sign_twice_odd (verified)"]:::verified
+  n5["ACK.reflected (verified)"]:::verified
+  n2 --> n5
+  n6["ACK.family_equation (verified)"]:::verified
+  n0 --> n6
+  n1 --> n6
+  n5 --> n6
+  n3 --> n6
+  n4 --> n6
+  n7["ACK.zero_of_sign (verified)"]:::verified
+  n8["ACK.central_zero (verified)"]:::verified
+  n6 --> n8
+  n7 --> n8
+  n9["ACK.residue_of_square (verified)"]:::verified
+  n10["ACK.reduce_to_squarefree (verified)"]:::verified
+  n9 --> n10
+  n11["ACK.of_point (verified)"]:::verified
+  n12["ACK.congruent_iff_point (verified)"]:::verified
+  n11 --> n12
+  n13["ACK.point_of_infinite (verified)"]:::verified
+  n14["ACK.triangle_of_points (verified)"]:::verified
+  n13 --> n14
+  n12 --> n14
+  n15["ACK.ack_of_points (verified)"]:::verified
+  n10 --> n15
+  n7 --> n15
+  n14 --> n15
+  n16["ACK.IsContinuation.eventuallyEq_nhdsNE (verified)"]:::verified
+  n17["ACK.curve_elliptic (verified)"]:::verified
+  n18["ACK.rank_of_zero (verified)"]:::verified
+  n17 --> n18
+  n16 --> n18
+  n19["ACK.infinite_of_rank (verified)"]:::verified
+  n20["ACK.points_of_bsd (verified)"]:::verified
+  n19 --> n20
+  n18 --> n20
+  n21["ACK.ack_of_bsd (verified)"]:::verified
+  n15 --> n21
+  n20 --> n21
+  n22["ACK.ack_from_rank (verified)"]:::verified
+  n21 --> n22
+  n6 --> n22
+  n23["ACK.specialize_rank (verified)"]:::verified
+  n24["ACK.ack_from_universal (verified)"]:::verified
+  n22 --> n24
+  n23 --> n24
+  n25["WeierstrassCurve.Affine.Rat.weakBSD (verified)"]:::verified
+  n26["ACK.adapt_order (verified)"]:::verified
+  n27["ACK.rank_formula (verified)"]:::verified
+  n25 --> n27
+  n26 --> n27
+  n28["ACK.alter_curtz_kubota (verified)"]:::verified
+  n24 --> n28
+  n27 --> n28
+  n29["FinalAudit (verified)"]:::verified
+  n25 -.-> n29
+  n26 -.-> n29
+  n27 -.-> n29
+  n8 -.-> n29
+  n28 -.-> n29
+  classDef verified fill:#def7eb,stroke:#145b40,color:#163929
+  classDef open fill:#fff0d4,stroke:#95570a,color:#543906

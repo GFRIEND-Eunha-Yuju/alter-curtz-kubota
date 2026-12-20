@@ -1,0 +1,53 @@
+closure.tsv: OK
+imports.tsv: OK
+consumer/Native/Adapter.lean: OK
+consumer/Native/Proof.lean: OK
+consumer/FinalAudit.lean: OK
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+2026-12-20T03:59:02Z
+PASS: 45 axiom reports, every dependency is in the standard allowlist.
+Explicit theorem parameters are not axioms. See the signatures above.
+2d4dd8d68d1323cf1463a9069360bc5e2d80fd24d6cf7ad81be1f6fd81746ec7  out/Native/Adapter.olean
+8d9a00684f93c6603d398b92a6b566a6cc22c91b68a1570306283af5f739c015  out/Native/Proof.olean
+WeierstrassCurve.Affine.Rat.weakBSD : ∀ (E : WeierstrassCurve.Affine ℚ) [WeierstrassCurve.IsElliptic E],
+  WeierstrassCurve.Affine.NumberField.WeakBSD E
+ACK.rank_formula : ACK.UniversalRankFormula
+ACK.alter_curtz_kubota : ∀ (n : ℕ),
+  n % 8 = 5 ∨ n % 8 = 6 ∨ n % 8 = 7 → ∃ a b c, 0 < a ∧ 0 < b ∧ 0 < c ∧ a ^ 2 + b ^ 2 = c ^ 2 ∧ a * b / 2 = ↑n
+'WeierstrassCurve.Affine.Rat.weakBSD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.adapt_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.rank_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.central_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.alter_curtz_kubota' depends on axioms: [propext, Classical.choice, Quot.sound]
+{
+  "audit_sha256": "0f785de78e84e2629bbe6738ea9f9898af0382884f50963cce05ff8e69ab4489",
+  "axioms": {
+    "WeierstrassCurve.Affine.Rat.weakBSD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ACK.adapt_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ACK.rank_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ACK.central_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ACK.alter_curtz_kubota": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}
+2026-12-20T03:59:47Z
+PASS: Lean checked the expanded target and all five axiom lists.

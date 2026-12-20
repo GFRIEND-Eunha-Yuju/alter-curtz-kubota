@@ -1,0 +1,43 @@
+{
+  "gate": {
+    "ACK.ack_from_universal": "ready_for_lean_check",
+    "ACK.central_zero": "ready_for_lean_check",
+    "ACK.alter_curtz_kubota": "ready_for_lean_check",
+    "FinalAudit": "ready_for_lean_check"
+  },
+  "ranked": [],
+  "unused": [],
+  "findings": [],
+  "order": [
+    "BSDTrackA.ECN_analytic",
+    "BSDTrackA.ECN_even_analytic",
+    "ACK.completed_eq_ratio",
+    "ACK.sign_odd",
+    "ACK.sign_twice_odd",
+    "ACK.zero_of_sign",
+    "ACK.residue_of_square",
+    "ACK.of_point",
+    "ACK.point_of_infinite",
+    "ACK.IsContinuation.eventuallyEq_nhdsNE",
+    "ACK.curve_elliptic",
+    "ACK.infinite_of_rank",
+    "ACK.specialize_rank",
+    "WeierstrassCurve.Affine.Rat.weakBSD",
+    "ACK.adapt_order",
+    "ACK.reflected",
+    "ACK.reduce_to_squarefree",
+    "ACK.congruent_iff_point",
+    "ACK.rank_of_zero",
+    "ACK.rank_formula",
+    "ACK.family_equation",
+    "ACK.triangle_of_points",
+    "ACK.points_of_bsd",
+    "ACK.central_zero",
+    "ACK.ack_of_points",
+    "ACK.ack_of_bsd",
+    "ACK.ack_from_rank",
+    "ACK.ack_from_universal",
+    "ACK.alter_curtz_kubota",
+    "FinalAudit"
+  ]
+}

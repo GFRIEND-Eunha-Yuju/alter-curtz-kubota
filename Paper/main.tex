@@ -26,12 +26,12 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-We deduce from Theorem~1.3 of the December 2026 OpenAI preprint on the Birch and Swinnerton-Dyer conjecture that every positive integer congruent to $5$, $6$ or $7$ modulo $8$ is the area of a right triangle with positive rational sides. Only the case of one point of infinite order is needed. We give the classical root-number argument and a second proof using Tunnell's formula. For each squarefree $d$ in these residue classes, we verify in Lean the central vanishing of the $L$-function of $y^2=x^3-d^2x$. The accompanying downstream code takes the passage from vanishing to a point as an explicit input.
+Every positive integer congruent to $5$, $6$ or $7$ modulo $8$ is the area of a right triangle with positive rational sides. We deduce this assertion from the one-point case of Theorem~1.3 of the December 2026 OpenAI preprint on the Birch and Swinnerton-Dyer conjecture. The root number forces a central zero on each relevant squarefree twist of $y^2=x^3-x$. We formalise the deduction in Lean, using the rank formula proved in the accompanying OpenAI development. The resulting theorem takes only the integer and its residue condition as inputs. We also give the classical argument via Tunnell's counts.
 \end{abstract}
 \section*{AI Disclosure}
 The author selected the classical root-number argument and initiated the formalisation project.
 OpenAI's Codex assisted with the literature review and drafted the manuscript and Lean proofs.
-The accompanying Lean files use the analytic development of~\cite{Family} and are available at
+The Lean proofs use the developments of~\cite{OAI,Family}. The sources and verification records are available at
 \begin{center}\small\url{https://github.com/GFRIEND-Eunha-Yuju/alter-curtz-kubota}.\end{center}
 \tableofcontents
 \section{Introduction}
@@ -63,7 +63,7 @@ For example, $45=3^2\cdot5$ and $(-4,6)$ lies on $E_5$. The triangle obtained fr
 
 \paragraph{Application (Corollary~\ref{cor:ack}).} Every positive integer $n\equiv5,6,7\pmod8$ is the area of a right triangle with positive rational sides. We invoke the case $m=1$ of Theorem~1.3 of~\cite{OAI} for the passage from a central zero to a rational point. Both arguments use this result. We do not give a new proof of the BSD rank formula.
 
-\paragraph{Formalisation.} Section~\ref{sec:lean} records the exact inputs to the Lean proofs. In particular, assigning an arbitrary value at a single point to a meromorphic representative cannot determine its order of vanishing.
+\paragraph{Formalisation.} The Lean proof uses the rank equality in Theorem~1.1 of~\cite{OAI}. To apply it, we must relate a zero of an entire function to the order of a meromorphic continuation. Section~\ref{sec:lean} explains why this comparison uses a punctured neighbourhood of $1$.
 
 \section{From a central zero to a triangle}\label{sec:point}
 \begin{lemma}\label{lem:reduce}
@@ -178,7 +178,7 @@ Now write $n=k^2d$ as in Lemma~\ref{lem:reduce}. As in Conrad's Example~20~\cite
 \end{proof}
 
 \section{What the Lean proofs check}\label{sec:lean}
-The downstream project uses Lean 4.36.0 and Mathlib revision \texttt{fc4f59e577fe}. Its script \texttt{prepare.py} extracts and adapts 38 modules from the Lean 4.37.0-rc1 project~\cite{Family}. The file \texttt{family.lock.json} records the source and port hashes, and \texttt{check.sh} replays the proofs and axiom checks. In the code, \texttt{ACK.Congruent} requires three positive rational sides and the exact area in Definition~\ref{def:cong}. For the group of rational points of $E_d$, we express infinite order of $P$ by injectivity of $a\mapsto aP$ on $\Z$.
+The statement of \texttt{ACK.alter\_curtz\_kubota} quantifies over all $n\in\mathbb N$. Its only hypothesis is that the remainder of $n$ modulo $8$ is $5$, $6$ or $7$. Its conclusion gives the three positive rational sides, the Pythagorean identity and the equality $ab/2=n$. We express infinite order of a point $P$ by injectivity of $a\mapsto aP$ on $\Z$.
 
 \paragraph{The family calculation.} We identify the Weierstrass model in the proof of Lemma~\ref{lem:point} with the model used in the analytic development of~\cite{Family}. We use its two theorems \texttt{ECN\_analytic} and \texttt{ECN\_even\_analytic}. For squarefree $d>0$ they give an entire $L$ that agrees with the curve's Dirichlet series on $\Re s>3/2$. In the completion $(A/(2\pi))^s\Gamma(s)L(s)$, their scales and signs are
 \[
@@ -200,14 +200,17 @@ Theorem in \texttt{ACK} & Conclusion and external inputs\\\midrule
 \texttt{central\_zero} & Central vanishing for squarefree $d$ in the three classes. No rank or analytic hypothesis.\\[3pt]
 \texttt{ack\_from\_points} & The triangle, given only the one-point implication of Theorem~\ref{thm:ack}.\\[3pt]
 \texttt{ack\_from\_rank} & The triangle, given the rank formula for $E_d$ for all positive integers $d$.\\[3pt]
-\texttt{ack\_from\_universal} & The three positive sides and both identities, given the rank formula for all elliptic curves over $\Q$.\\\bottomrule
+\texttt{ack\_from\_universal} & The three positive sides and both identities, given the rank formula for all elliptic curves over $\Q$.\\[3pt]
+\texttt{alter\_curtz\_kubota} & The same conclusion from the residue condition alone (Lean 4.34.1).\\\bottomrule
 \end{tabular}
 \end{center}
 
-\paragraph{Scope.} The code checks both triangle constructions, the squarefree reduction, the local obstructions and~\eqref{eq:balance}. The counting proof still takes the implication $B(d)=0\Rightarrow L(E_d,1)=0$ as an input. The preprint theorem used in Corollary~\ref{cor:ack} is a citation in the written proof. In this downstream project the rank formula remains a parameter of \texttt{ack\_from\_universal}. The points $(-4,6)$, $(12,36)$ and $(25,120)$ on $E_5,E_6,E_7$, respectively, certify all areas $5k^2,6k^2,7k^2$ for positive integers $k$ without any analytic input.
+\paragraph{Checking the rank input.} In Lean 4.34.1 with Mathlib revision \texttt{d13f23b723b8}, we import \texttt{OAI.NumberTheory.BSD.WeakBSD} at revision \texttt{25d68c071b48} of~\cite{OAI}. The theorem \texttt{weakBSD} gives the meromorphic continuation and rank equality. After matching the casts in that equality, \texttt{ACK.rank\_formula} supplies the argument of \texttt{ACK.ack\_from\_universal}. We checked the final theorem against a separately written type with the conclusion expanded. Its axiom report lists only \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}.
+
+\paragraph{Reproduction and scope.} Both builds adapt the same 38 analytic modules from~\cite{Family}. The separate Lean 4.36.0 build (Mathlib \texttt{fc4f59e577fe}) stops at \texttt{ack\_from\_universal}, with the rank formula as an argument. Only the root-number proof is formalised end to end. For Section~\ref{sec:counts} we checked the local obstructions and~\eqref{eq:balance}, but the implication $B(d)=0\Rightarrow L(E_d,1)=0$ remains an input to the counting argument. The root-number proof does not use it.
 
 \section*{Acknowledgements}
-The author thanks the contributors to~\cite{Family} for making their formal proofs available, and GFRIEND for the music and encouragement that accompanied this work.
+The author thanks the contributors to~\cite{OAI,Family} for making their formal proofs available, and GFRIEND for the music and encouragement that accompanied this work.
 \begin{thebibliography}{9}\small
 \bibitem{ACK} R. Alter, T. B. Curtz and K. K. Kubota, Remarks and results on congruent numbers, \emph{Proceedings of the Third Southeastern Conference on Combinatorics, Graph Theory and Computing}, Florida Atlantic University, Boca Raton, 1972, 27--35.
 \bibitem{BirchStephens} B. J. Birch and N. M. Stephens, The parity of the rank of the Mordell-Weil group, \emph{Topology} \textbf{5} (1966), 295--299. \href{https://doi.org/10.1016/0040-9383(66)90021-8}{doi:10.1016/0040-9383(66)90021-8}.

@@ -1,0 +1,19 @@
+{
+  "strict_exit": 0,
+  "gate": {
+    "ACK.ack_from_universal": "ready_for_lean_check",
+    "ACK.central_zero": "ready_for_lean_check",
+    "ACK.alter_curtz_kubota": "ready_for_lean_check",
+    "FinalAudit": "ready_for_lean_check"
+  },
+  "statuses": {
+    "verified": 30
+  },
+  "edges": 34,
+  "unused": [],
+  "findings": 0,
+  "reviewed_index": "8f99ee9bc48ee97843549490331a9e3de3afa7037a7d760b67ee6b6a8db97dea",
+  "graph_sha256": "7dbba5b2be49a7718c1c686471d6166a03d581e242e9f71c6a291b5d11fd22a3",
+  "nero_sha256": "af4cb1eb93a280e0703b9a092e250dd4daaf43c0c8a68c6d32800eeac77daa78",
+  "note": "No Lean execution. Graph readiness is not proof."
+}

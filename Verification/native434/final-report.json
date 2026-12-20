@@ -1,0 +1,30 @@
+{
+  "audit_sha256": "0f785de78e84e2629bbe6738ea9f9898af0382884f50963cce05ff8e69ab4489",
+  "axioms": {
+    "WeierstrassCurve.Affine.Rat.weakBSD": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ACK.adapt_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ACK.rank_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ACK.central_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ACK.alter_curtz_kubota": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

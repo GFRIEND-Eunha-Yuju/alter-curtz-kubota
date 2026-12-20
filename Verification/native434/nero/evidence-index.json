@@ -1,0 +1,20 @@
+{
+  "pins": "53432e68c31511cdf06375188e162829a1806b13cddeca9d5d4d41eab0d8c05b",
+  "lean": "5045d0056413266e57c625dcd7c365b10e377c52",
+  "mathlib_expected_operator_check": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "openai_math": "25d68c071b4859f800ddbe07a3d51f37830104d2",
+  "build_report": "62cb36d2644a418ae053498c86994e613e8bfd3801b4d1f0b5168e0f11e4c87b",
+  "finalize_log": "d43a3379e0c5c3667c87067ba0a38146bf9464beadb6dc34d99a9a5305ba99f9",
+  "exit_record": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+  "manifest": "18f72bb7d3afc456dd83e74920d3b16042fc09961a2cd010c477cd2366aa9c5e",
+  "final_report": "029b7f4b03596d659f618bcc92ab4c141a386d9a857ea9f9aefacf36d92cb183",
+  "final_audit": "0f785de78e84e2629bbe6738ea9f9898af0382884f50963cce05ff8e69ab4489",
+  "locks": {
+    "closure.tsv": "33692cc47b4ef3cfa446d549def04449e7f19a811dc7bc4d018db99ed4451ed5",
+    "imports.tsv": "d651067683ec30e6eb64969552d5fcfeb9cf9edcf575f4dfc5cdd489c58d0330",
+    "setup434.sh": "a3f8742578037aad39dcd4830568da60be870e661ef6bd7b930d868ea99218b1",
+    "finalize.sh": "506eaa325c69648e74cd45cbc61bb204a64b91a7fe8707196fc7b6aeadda1af6",
+    "check_final.py": "29b3a02037a4cc7f052ca2f06d9864a5de01a4834001c865526020c1d805f8f2",
+    "verify_build.py": "9467dcd02ee5cd3ab80d4d16c082823cffe6b8faabbd8fc2a343a6ab6fc30d98"
+  }
+}

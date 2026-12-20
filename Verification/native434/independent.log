@@ -1,0 +1,11 @@
+33dbe0c9fd5146194939319340342b8c0fcb79a99b28012155daa351a6c3187d  Independent/Statement.lean
+d49983c028a4dce4e456b7440d94d7ab8ffb90dbe89eafeff2eac607ad30c13a  Independent/Check.lean
+def TriangleSpec.Target : Prop :=
+∀ (n : ℕ), n % 8 = 5 ∨ n % 8 = 6 ∨ n % 8 = 7 → ∃ a b c, 0 < a ∧ 0 < b ∧ 0 < c ∧ a ^ 2 + b ^ 2 = c ^ 2 ∧ a * b / 2 = ↑n
+def TriangleSpec.DoubledArea : Prop :=
+∀ (n : ℕ), n % 8 = 5 ∨ n % 8 = 6 ∨ n % 8 = 7 → ∃ a b c, 0 < a ∧ 0 < b ∧ 0 < c ∧ a * a + b * b = c * c ∧ a * b = 2 * ↑n
+'TriangleSpec.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TriangleSpec.doubled' depends on axioms: [propext, Classical.choice, Quot.sound]
+11652fc5328e5edab0d661546c838771218f2ce4c45b6074d46c4d5360b21c5d  isolated/Independent/Check.olean
+3c08313a832d533a55381b993de283dec782acb3c4f8dba634fcd49c2a3a4d53  isolated/Independent/Statement.olean
+PASS: independently elaborated statement and doubled-area formulation.
