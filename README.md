@@ -1,13 +1,19 @@
-# The Alter–Curtz–Kubota conjecture from the BSD rank formula
+# Alter–Curtz–Kubota Conjecture (1972)
+
+**Question.** A right triangle with sides 3, 4 and 5 has area 6. If the sides can be rational numbers, can the area be **any** positive integer that leaves remainder 5, 6 or 7 on division by 8?
+
+**This work.** The paper and Lean proof use the Birch and Swinnerton-Dyer rank formula to show that the answer is yes. The [example for area 45](#proof-in-brief) shows how a rational point on an elliptic curve gives the three sides.
 
 **Taoyu Zhu** · 20 December 2026
 
 1. Biomedical Pioneering Innovation Center (BIOPIC), Peking University, Beijing 100871, China
 2. Ourproof
 
-[Paper (PDF)](Paper/main.pdf) · [LaTeX](Paper/main.tex) · [Final Lean theorem](Native434/Native/Proof.lean) · [Build instructions](Native434/README.md) · [Verification records](Verification/native434/README.md)
+[The Alter–Curtz–Kubota conjecture from the BSD rank formula (PDF)](Paper/main.pdf) · [LaTeX](Paper/main.tex) · [Final Lean theorem](Native434/Native/Proof.lean) · [Build instructions](Native434/README.md) · [Verification records](Verification/native434/README.md)
 
-Every positive integer congruent to 5, 6 or 7 modulo 8 is the area of a right triangle with three positive rational sides. The [final theorem](Native434/Native/Proof.lean) in the Lean 4.34.1 build has the following statement in namespace `ACK`:
+## Lean statement
+
+The [final theorem](Native434/Native/Proof.lean) in the Lean 4.34.1 build has the following statement in namespace `ACK`:
 
 ```lean
 theorem alter_curtz_kubota (n : ℕ) (h : n % 8 = 5 ∨ n % 8 = 6 ∨ n % 8 = 7) :
