@@ -1,0 +1,242 @@
+PASS: 38 analytic dependency sources verified before and after the Lean 4.36 port.
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00
+mathlib HEAD: fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+46d97140586c5ca2e126c6447f80c4d697fc5c9510c02448b8558355a85ef21e  Mathlib/Data/Nat/Squarefree.olean
+dc371994bafc344249f53c257f89f3b245b30ebe84f767ba4a6e8e7767c089e5  Mathlib/AlgebraicGeometry/EllipticCurve/LFunction.olean
+d78b2cf962c5c5f661259c04967478b1b70f8759654e66c69c8431d306eee8f9  Mathlib/Analysis/SpecialFunctions/Gamma/Basic.olean
+2c783d4f0c3b9f9ff16e225fb816acdb92566a658f87ce2314fdf162ad6f48e4  ACK/Analytic.lean
+c7f50d32e56f4fdbcdf9ce84b3d0bfe2a30ca41e6a36b42cea76d5408d0041ba  ACK/Counts.lean
+68aada9fe812c27a0192307076896452d6c4990b99965e5860734f3fd9e5de6a  ACK/Criterion.lean
+2cab213ebcd6877505206f89729eb8942264666ef32d0757d93d11a291618833  ACK/Curve.lean
+d752a67afa68834276c68d5ba84e234185b8a447532b342d7ad3ca7b2d7b97cc  ACK/Examples.lean
+582d1fad8d1cdc0b24a1fb41130e919b98b346f20cfd4de67563385937b904b2  ACK/Functional.lean
+39ea2003b6074d3bd4c89dae53352d404da0520485b5d131609fc6d382e8075d  ACK/Main.lean
+ad38623965418975bcb52eae45c1f9cec6461fa02c20ca214322e2309935d90c  ACK/Parity.lean
+096a40b0fdb01101abeb76101a0066cfd387c879b8158b67cb9a6a5c79f6f32c  ACK/Reduction.lean
+b00958e7c48d2733f47b29147fbca20b6424d3ecabeff15e2e4ca476861f6580  ACK/Triangle.lean
+e0974c3eeeb8e506e6d02edc34e545dcce2f51ab3fa78d37af21bbae38a39035  Bridge/Family.lean
+bb463bbaf8631436d2c3183488a3befb13bfaba0c8bb3179d4f6f1805780c115  Bridge/Normalization.lean
+c8433d72ba5f69199e9c9eccc4a614e53d01f40dbea617b80d2ad81bb0e76ea2  ACK.lean
+50835fcb4975a45cc750216b3ee2b0c63a7daddb3fd610b1a77d731dd3147b7d  Audit.lean
+582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  lean-toolchain
+bc2d96822d64b9676e32e78b3b2428521ef8f40a417a539e1453a878a0c71df5  lakefile.toml
+3ea38f94af6cd5362a05d63b4cda1b95fb748a0be06e8e8fe826b0008f0b91bd  lake-manifest.json
+f9b7c1d70df40ea3743ad1f21866a8bdf45dacc9557d77d1a691b234d4ca52e5  audit.py
+a72b3505f74627aea6dd1098877b93f92bf9e8c14c62da192bd37bceab6d75f7  check.sh
+68ac49676e803951d77c761fd4a97587642820423b96dddb7cbdf3c505bcfd87  family.lock.json
+6287d92459d84ff8a405f879ee14ce38dad9afd7c479c7b5a8ff828dd68565da  build.py
+8b4ca1940f40f13a4f05796965d2e4f8c833237f05717aecba91a7e98466673c  prepare.py
+5038e0268cf6fc050cc1fff7fc9b02e7d9969d25914f323e7244b9df8841ecca  BSDTrackA/BSDFamily.lean
+55bf46dbbdb447eae641c8e5b29c323009cc7838a8b00e97a1fc60e4e5b82544  BSDTrackA/BSDFamilyEven.lean
+81e0e653d69841514e9b0fcd21163b92bbca9d6335353df158058baf72f27c62  BSDTrackA/CM32Coeff.lean
+c8fe0dc0fbc0a6760ee01ccc1d1fd8e3f19527d13e809b29ca92e5128db50c6e  BSDTrackA/CM32Dirichlet.lean
+3dddc77e09fea683d69bbbe6800788d46eb10e02c97e9a0ddc8ce96b7a5c9ef0  BSDTrackA/CM32FE.lean
+189661b6bae0577d1bc3cbaf0464712a0a0104a53309615e7bcdacce4f72db08  BSDTrackA/CM32Gauss.lean
+9d1605546efbfcd5c36a49be0a48c39b5a7c10bf4e1603efb8a636f93681aeb3  BSDTrackA/CM32Hecke.lean
+a6c5ad352d219f4df14e77893b8e3ba5365a0903670062efa5dc711bff609519  BSDTrackA/CM32Pos.lean
+a595ead2561ba3fc4bccbb4c7c4ee27fcbafd5f544308d90b6d93277b710b5d6  BSDTrackA/CM32Product.lean
+772edcedac27af4d0327e98b7a7bddaa71ac8c48c5c2179bc710a27e102d4151  BSDTrackA/CM32Theta.lean
+16e5fb56b82c2cdad94ad39d130ffb00cf014264ce6b0a4b2d06b523271479fb  BSDTrackA/CM64Coeff.lean
+a54c83251d0332d309b0c69eb184e76eeacb563f8c2a65a5b80c8c13dd38a0ee  BSDTrackA/CM64FE.lean
+27595f55a163cf3ebceec7632f8123feddb6a5b8f08c6fe2ab63c5e429e16b1f  BSDTrackA/EigenTwist.lean
+b648f21055f60d9aed8c5bf6169a45285b8cb046213154f212065edd49ffce43  BSDTrackA/FamilyCoeff.lean
+a3d83ecc8daafed6bb2e1e36b848bed95e3215bad915713ef5e039694c330fd1  BSDTrackA/FamilyDual.lean
+92839cdb38b2dc23056d3cdf409115ba040375bc165c0a217add14c6cf6b8989  BSDTrackA/FamilyEven.lean
+daaefd10e2977cfab6574e172f3dda4f8a2733a7d7b5b43adf71b98aabe8a1ea  BSDTrackA/FamilyEvenCoeff.lean
+c6f97be8130561f7d8718b5566757d7b0ffaa422f3d06529076bb32e35dc6f45  BSDTrackA/FamilyEvenL.lean
+815d5cdd842014ad63b6e2961985528ff63e03a8d6c881f72caca4ca2fb0f3fc  BSDTrackA/FamilyEvenTab.lean
+220d2618ac2bde68b43723979c081be4272257385f035dffacfd4f4344084cae  BSDTrackA/FamilyFE.lean
+56049a85dd9f5338baf9623cc105fa6d48103e36a9120a65b3f95616a057f576  BSDTrackA/FamilyL.lean
+ecb7b31eeb37483f21d3e033d8eb1edc3725751a8bb199b78fb0fe99d9cf68fe  BSDTrackA/FamilySymm.lean
+1391ae0e7ee009fae5f5395783353e74a7bd1ff27482badf2b43b6adba0bd849  BSDTrackA/ThetaZMod.lean
+d3864835ee364525fdc045b86edf0ad863e163b0010c49cf4848a50b46a7d1ce  BSDTrackA/TwistCRT.lean
+cf6b11ea7569f9560b26e2f8e961f0596e57a64a9e6313d6fa0cb56760e369f0  BsdB/CNCoeff.lean
+e2cb512da8b9632c01b6e867769c9b39e0e746c967b61a1dc53228891be94989  BsdB/E1Coeff.lean
+fdcf9141e7932ea17945d7d21fb080727cf6933c662b79ada437b32aa1c2dc8b  BsdB/E36Coeff.lean
+131cfd08e8f3244e85d2a780d695b09bdd915f8ac5aa70a9104b713930ff8a37  BsdB/EightDvd.lean
+4519512783b1b70f39abe68dcf64a70e10150068f15a686b700154556173e0ee  BsdB/Gauss.lean
+3ad5c995ba7d4736f79e03ac13c252e061e15aa648acba3296ce88fed307ffbd  BsdB/Jacobsthal.lean
+de2896ab0e66c7e459327ec5d3c47d08f9ec21d71aeba598069f43f813fa3bce  BsdB/LFunctionCoeff.lean
+c71fea6bdb1e96e7ae4f75772a64db184366ab7441687f100b4170a3da86b379  BsdB/LocalFactor.lean
+76e87dcd5599b4925ef595710784c376c23e3a401847bd614e3a2a8f55d9c405  BsdB/LocalFactorBad.lean
+8fdefabcb65ac827bcb5251dbf0cadb5fc7cab3933794c0dedd6a8b77ed539c5  BsdB/LocalFactorOne.lean
+e49afa5cb9e71bf6ed79fc7364d19d0863e51c45d3d127582aee5707f5eadb0d  BsdB/LocalFactorTwo.lean
+6080698ab2cd0c001905da9b77d17aa0fb929a34d61dddea3cc7288ed2b2b159  BsdB/PointCount.lean
+fa24d7f505e3ed5560a14ed56659a75c7b5b73fd6b634c15e51a5d5f86caf986  BsdB/ResidueQ.lean
+5142338e0c35ffc17f6a71da7e9f24747c4a60d1fa2797fddbac8dc91210069f  BsdB/SumSqUnique.lean
+PASS: 51 source modules are in the transitive closure of ACK.
+PASS BsdB.Jacobsthal
+PASS BsdB.PointCount
+PASS BSDTrackA.EigenTwist
+PASS BSDTrackA.CM32Gauss
+PASS BSDTrackA.CM32Theta
+PASS ACK.Triangle
+PASS ACK.Counts
+PASS ACK.Curve
+PASS ACK.Functional
+PASS BsdB.EightDvd
+PASS BSDTrackA.TwistCRT
+PASS BsdB.LocalFactor
+PASS BSDTrackA.CM32Hecke
+PASS ACK.Reduction
+PASS ACK.Parity
+PASS ACK.Criterion
+PASS BSDTrackA.CM32Product
+PASS ACK.Analytic
+PASS BsdB.LocalFactorTwo
+PASS ACK.Examples
+PASS BsdB.Gauss
+PASS ACK.Main
+PASS BsdB.LocalFactorBad
+PASS BSDTrackA.ThetaZMod
+PASS BsdB.ResidueQ
+PASS BSDTrackA.CM32Pos
+PASS Bridge.Normalization
+PASS BSDTrackA.FamilyDual
+PASS BSDTrackA.CM32FE
+PASS BsdB.LocalFactorOne
+PASS BSDTrackA.CM64FE
+PASS BsdB.LFunctionCoeff
+PASS BSDTrackA.CM32Dirichlet
+PASS BSDTrackA.CM32Coeff
+PASS BsdB.SumSqUnique
+PASS BsdB.E1Coeff
+PASS BSDTrackA.FamilySymm
+PASS BSDTrackA.CM64Coeff
+PASS BsdB.E36Coeff
+PASS BSDTrackA.FamilyFE
+PASS BsdB.CNCoeff
+PASS BSDTrackA.FamilyL
+PASS BSDTrackA.FamilyEvenTab
+PASS BSDTrackA.FamilyCoeff
+PASS BSDTrackA.BSDFamily
+PASS BSDTrackA.FamilyEven
+PASS BSDTrackA.FamilyEvenL
+PASS BSDTrackA.FamilyEvenCoeff
+PASS BSDTrackA.BSDFamilyEven
+PASS Bridge.Family
+PASS ACK
+def ACK.Target : ℕ → Prop :=
+fun n => n % 8 = 5 ∨ n % 8 = 6 ∨ n % 8 = 7
+def ACK.Congruent : ℕ → Prop :=
+fun n => ∃ a b c, 0 < a ∧ 0 < b ∧ 0 < c ∧ a ^ 2 + b ^ 2 = c ^ 2 ∧ a * b / 2 = ↑n
+def ACK.RankFormula : Prop :=
+∀ (d : ℕ),
+  0 < d →
+    WeierstrassCurve.IsElliptic (ACK.curve d) →
+      ∃ M,
+        Meromorphic M ∧
+          (∀ (s : ℂ), 3 / 2 < s.re → M s = WeierstrassCurve.LSeries (ACK.curve d) s) ∧
+            meromorphicOrderAt M 1 = ↑↑(Module.finrank ℤ (ACK.curve d).Point)
+def ACK.IsContinuation : ℕ → (ℂ → ℂ) → Prop :=
+fun d L => Differentiable ℂ L ∧ ∀ (s : ℂ), 3 / 2 < s.re → L s = WeierstrassCurve.LSeries (ACK.curve d) s
+def ACK.SignedEquation : Prop :=
+∀ (d : ℕ),
+  0 < d →
+    Squarefree d →
+      ∃ N,
+        0 < N ∧
+          ∃ L,
+            ACK.IsContinuation d L ∧
+              ∀ (s : ℂ), 0 < s.re → s.re < 2 → ACK.completed N L s = ACK.signAt d * ACK.completed N L (2 - s)
+def ACK.TunnellSufficiency : Prop :=
+∀ (d : ℕ), 0 < d → Squarefree d → ACK.R d 8 = 2 * ACK.R d 32 → ACK.Congruent d
+def ACK.CoefficientVanishing : Prop :=
+∀ (d : ℕ), 0 < d → Squarefree d → ACK.balance d = 0 → ∃ L, ACK.IsContinuation d L ∧ L 1 = 0
+def ACK.triples : ℕ → ℕ → Set (ℤ × ℤ × ℤ) :=
+fun d u => {p | p.1 ^ 2 + (if d % 2 = 0 then 4 else 2) * p.2.1 ^ 2 + ↑u * p.2.2 ^ 2 = ↑(if d % 2 = 0 then d / 2 else d)}
+def ACK.balance : ℕ → ℤ :=
+fun d => ↑(ACK.evenTriples d).ncard - ↑(ACK.oddTriples d).ncard
+ACK.ack_of_bsd (bsd : ACK.RankFormula) (fe : ACK.SignedEquation) {n : ℕ} (h : ACK.Target n) : ACK.Congruent n
+ACK.ack_of_tunnell (criterion : ACK.TunnellSufficiency) {n : ℕ} (h : ACK.Target n) : ACK.Congruent n
+ACK.ack_of_coefficient (bsd : ACK.RankFormula) (cf : ACK.CoefficientVanishing) {n : ℕ} (h : ACK.Target n) :
+  ACK.Congruent n
+ACK.sufficiency_of_bsd (bsd : ACK.RankFormula) (cf : ACK.CoefficientVanishing) : ACK.TunnellSufficiency
+ACK.reduce_to_squarefree (step : ∀ (d : ℕ), 0 < d → Squarefree d → ACK.Target d → ACK.Congruent d) {n : ℕ}
+  (h : ACK.Target n) : ACK.Congruent n
+ACK.signed_sum_eq (d : ℕ) : (∑ p ∈ ⋯.toFinset, if Even p.2.2 then 1 else -1) = 2 * ↑(ACK.R d 32) - ↑(ACK.R d 8)
+ACK.point_of_rank {d : ℕ} (hr : 0 < Module.finrank ℤ (ACK.curve d).Point) : ∃ x y, y ≠ 0 ∧ y ^ 2 = x ^ 3 - ↑d ^ 2 * x
+ACK.congruent_iff_point {d : ℕ} (hd : 0 < d) : ACK.Congruent d ↔ ∃ x y, y ≠ 0 ∧ y ^ 2 = x ^ 3 - ↑d ^ 2 * x
+ACK.rank_of_zero (hBSD : ACK.RankFormula) {d : ℕ} (hd : 0 < d) {L : ℂ → ℂ} (hL : ACK.IsContinuation d L)
+  (hz : L 1 = 0) : 0 < Module.finrank ℤ (ACK.curve d).Point
+ACK.zero_of_sign {d N : ℕ} {L : ℂ → ℂ} (hd : d % 8 = 5 ∨ d % 8 = 6 ∨ d % 8 = 7) (hN : 0 < N)
+  (hfe : ∀ (s : ℂ), 0 < s.re → s.re < 2 → ACK.completed N L s = ACK.signAt d * ACK.completed N L (2 - s)) : L 1 = 0
+'ACK.congruent_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.of_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.congruent_iff_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.curve_elliptic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.point_of_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.scale_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.residue_of_square' depends on axioms: [propext, Quot.sound]
+'ACK.reduce_to_squarefree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.triples_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.triples_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.counts_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.balance_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.signed_sum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.IsContinuation.eventuallyEq_nhdsNE' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.rank_of_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.zero_of_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.triangle_of_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.sufficiency_of_bsd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.ack_of_bsd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.ack_of_tunnell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.ack_of_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+def ACK.UniversalRankFormula : Prop :=
+∀ (E : WeierstrassCurve.Affine ℚ),
+  WeierstrassCurve.IsElliptic E →
+    ∃ M,
+      (Meromorphic M ∧ ∀ (s : ℂ), 3 / 2 < s.re → M s = WeierstrassCurve.LSeries E s) ∧
+        meromorphicOrderAt M 1 = ↑↑(Module.finrank ℤ E.Point)
+def ACK.PointsFromVanishing : Prop :=
+∀ (d : ℕ),
+  0 < d → Squarefree d → ∀ (L : ℂ → ℂ), ACK.IsContinuation d L → L 1 = 0 → ∃ P, Function.Injective fun a => a • P
+def ACK.completed : ℕ → (ℂ → ℂ) → ℂ → ℂ :=
+fun N L s => ↑N ^ (s / 2) * (2 * ↑Real.pi) ^ (-s) * Complex.Gamma s * L s
+def ACK.signAt : ℕ → ℂ :=
+fun d => if d % 8 = 5 ∨ d % 8 = 6 ∨ d % 8 = 7 then -1 else 1
+ACK.specialize_rank (bsd : ACK.UniversalRankFormula) : ACK.RankFormula
+ACK.points_of_bsd (bsd : ACK.RankFormula) : ACK.PointsFromVanishing
+ACK.ack_of_points (pts : ACK.PointsFromVanishing) (fe : ACK.SignedEquation) {n : ℕ} (h : ACK.Target n) : ACK.Congruent n
+ACK.sufficiency_of_points (pts : ACK.PointsFromVanishing) (cf : ACK.CoefficientVanishing) : ACK.TunnellSufficiency
+ACK.three_families {k : ℕ} (hk : 0 < k) :
+  ACK.Congruent (k ^ 2 * 5) ∧ ACK.Congruent (k ^ 2 * 6) ∧ ACK.Congruent (k ^ 2 * 7)
+'ACK.infinite_of_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.point_of_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.specialize_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.points_of_bsd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.triangle_of_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.ack_of_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.sufficiency_of_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.congruent_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.congruent_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.three_families' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.example_45' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BSDTrackA.ECN_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BSDTrackA.ECN_even_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BsdB.LFunction_ECN_eq_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.curve_eq_ecn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.completed_eq_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.sign_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.sign_twice_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.reflected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.family_equation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.central_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.ack_from_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.ack_from_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ACK.ack_from_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+ACK.family_equation : ACK.SignedEquation
+ACK.central_zero {d : ℕ} (hs : Squarefree d) (ht : ACK.Target d) : ∃ L, ACK.IsContinuation d L ∧ L 1 = 0
+ACK.ack_from_universal
+  (bsd :
+    ∀ (E : WeierstrassCurve.Affine ℚ),
+      WeierstrassCurve.IsElliptic E →
+        ∃ M,
+          (Meromorphic M ∧ ∀ (s : ℂ), 3 / 2 < s.re → M s = WeierstrassCurve.LSeries E s) ∧
+            meromorphicOrderAt M 1 = ↑↑(Module.finrank ℤ E.Point))
+  {n : ℕ} (h : n % 8 = 5 ∨ n % 8 = 6 ∨ n % 8 = 7) :
+  ∃ a b c, 0 < a ∧ 0 < b ∧ 0 < c ∧ a ^ 2 + b ^ 2 = c ^ 2 ∧ a * b / 2 = ↑n
+PASS: 45 axiom reports, every dependency is in the standard allowlist.
+Explicit theorem parameters are not axioms. See the signatures above.
+CLEAN FAMILY BUILD AND AUDIT PASSED

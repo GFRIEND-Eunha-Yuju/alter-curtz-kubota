@@ -1,0 +1,221 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,microtype}
+\usepackage[margin=28mm,headheight=15pt]{geometry}
+\usepackage{tikz,booktabs}
+\usepackage[colorlinks=true,allcolors=black,bookmarksnumbered]{hyperref}
+\hypersetup{pdftitle={The Alter--Curtz--Kubota conjecture from the BSD rank formula},pdfauthor={Taoyu Zhu},pdfsubject={Congruent numbers, root numbers and Tunnell's criterion}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\C}{\mathbb C}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\ord}{\operatorname{ord}}
+\newcommand{\TF}{\mathcal T}
+\newcommand{\ackstatement}{Assume that for every positive squarefree integer $d$, the equality $L(E_d,1)=0$ implies that $E_d(\Q)$ contains a point of infinite order. Then every positive integer $n\equiv5,6,7\pmod 8$ is a congruent number.}
+\setcounter{tocdepth}{1}
+\setlength{\emergencystretch}{1.6em}
+\title{The Alter--Curtz--Kubota conjecture\\[2pt]from the BSD rank formula}
+\author{Taoyu Zhu}
+\date{20 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We deduce from Theorem~1.3 of the December 2026 OpenAI preprint on the Birch and Swinnerton-Dyer conjecture that every positive integer congruent to $5$, $6$ or $7$ modulo $8$ is the area of a right triangle with positive rational sides. Only the case of one point of infinite order is needed. We give the classical root-number argument and a second proof using Tunnell's formula. For each squarefree $d$ in these residue classes, we verify in Lean the central vanishing of the $L$-function of $y^2=x^3-d^2x$. The accompanying downstream code takes the passage from vanishing to a point as an explicit input.
+\end{abstract}
+\section*{AI Disclosure}
+The author selected the classical root-number argument and initiated the formalisation project.
+OpenAI's Codex assisted with the literature review and drafted the manuscript and Lean proofs.
+The accompanying Lean files use the analytic development of~\cite{Family} and are available at
+\begin{center}\small\url{https://github.com/GFRIEND-Eunha-Yuju/alter-curtz-kubota}.\end{center}
+\tableofcontents
+\section{Introduction}
+A $3,4,5$ triangle has area $6$. Dilating it by $3$ gives a triangle of area $54$, again $6$ modulo $8$. Why should the whole residue class occur, and why should $5$ and $7$ occur as well? This conjecture is usually attributed to Alter, Curtz and Kubota~\cite{ACK}. Figure~\ref{fig:scale} illustrates the part of the problem that scaling alone explains.
+\begin{definition}\label{def:cong}
+A positive integer $n$ is a \emph{congruent number} if there exist $a,b,c\in\Q_{>0}$ with $a^2+b^2=c^2$ and $ab=2n$. For a positive integer $d$ write $E_d$ for the elliptic curve $y^2=x^3-d^2x$ over $\Q$. Its $L$-function is normalised to have centre $s=1$.
+\end{definition}
+\begin{figure}[!ht]
+\centering
+\begin{tikzpicture}[scale=.41,thick,font=\small]
+\begin{scope}[xshift=0cm]
+\draw (0,0)--node[below]{$4$}(4,0)--node[right]{$3$}(4,3)--node[above left]{$5$}cycle;
+\draw (3.55,0)--(3.55,.45)--(4,.45);
+\end{scope}
+\draw[->] (5.8,1.45)--node[above]{$\times 3$}(8.6,1.45);
+\begin{scope}[xshift=9.8cm]
+\draw (0,0)--node[below]{$12$}(12,0)--node[right]{$9$}(12,9)--node[above left]{$15$}cycle;
+\draw (11.4,0)--(11.4,.6)--(12,.6);
+\end{scope}
+\end{tikzpicture}
+\caption{The same rational shape at areas $6$ and $54$. The side lengths scale by $3$ and the area by $3^2$.}\label{fig:scale}
+\end{figure}
+
+Stephens~\cite{Stephens} observed that a weak form of the Birch and Swinnerton-Dyer conjecture (BSD) implies the assertion. Tunnell~\cite{Tunnell} later related the central value to two finite counts. Conrad~\cite[Example~20]{Conrad} gave the resulting congruence argument. We present these classical deductions together to isolate precisely where one needs a theorem that produces rational points.
+
+\paragraph{Main result (Theorem~\ref{thm:ack}).} \emph{\ackstatement}
+
+For example, $45=3^2\cdot5$ and $(-4,6)$ lies on $E_5$. The triangle obtained from this point has legs $3/2$ and $20/3$, so dilating it by $3$ gives area $9\cdot(3/2)(20/3)/2=45$.
+
+\paragraph{Application (Corollary~\ref{cor:ack}).} Every positive integer $n\equiv5,6,7\pmod8$ is the area of a right triangle with positive rational sides. We invoke the case $m=1$ of Theorem~1.3 of~\cite{OAI} for the passage from a central zero to a rational point. Both arguments use this result. We do not give a new proof of the BSD rank formula.
+
+\paragraph{Formalisation.} Section~\ref{sec:lean} records the exact inputs to the Lean proofs. In particular, assigning an arbitrary value at a single point to a meromorphic representative cannot determine its order of vanishing.
+
+\section{From a central zero to a triangle}\label{sec:point}
+\begin{lemma}\label{lem:reduce}
+Write $n=k^2d$ with $k,d$ positive integers and $d$ squarefree. Then $n$ is congruent if and only if $d$ is congruent. If $n\equiv5,6,7\pmod8$, then $k$ is odd and $d\equiv n\pmod8$.
+\end{lemma}
+\begin{proof}
+Such a factorisation follows by separating the even part of each prime exponent. Multiplying all sides by $k$ multiplies the area by $k^2$, and division by $k$ reverses this operation. None of the three residue classes is divisible by $4$, so $2\nmid k$. Writing $k=2j+1$ gives $k^2=1+4j(j+1)\equiv1\pmod8$.
+\end{proof}
+
+\begin{lemma}\label{lem:point}
+For a positive integer $d$, the number $d$ is congruent if and only if $E_d$ has an affine rational point $(x,y)$ with $y\ne0$. In particular, positive rank suffices.
+\end{lemma}
+\begin{proof}
+The discriminant is $64d^6\ne0$. We use the maps in~\cite[p.~891]{OAI}. For an affine point with $y\ne0$, the equality $x(x^2-d^2)=y^2$ excludes $x=0$ and $x=\pm d$. Put
+\begin{equation}\label{eq:sides}
+a=\frac{|x^2-d^2|}{|y|},\qquad b=\frac{2d|x|}{|y|},\qquad c=\frac{x^2+d^2}{|y|}.
+\end{equation}
+All three numbers are positive and rational. The identity
+$(x^2-d^2)^2+4d^2x^2=(x^2+d^2)^2$ gives $a^2+b^2=c^2$, and
+\[
+ \frac{ab}{2}=d\,\frac{|x(x^2-d^2)|}{y^2}=d.
+\]
+Conversely, given a triangle of area $d$, put $x=d(c+a)/b$ and $y=2dx/b$. These are positive rationals. Since $(c+a)^2-b^2=2a(c+a)$ and $ab=2d$, we have
+\[
+ x^2-d^2=\frac{2d^2a(c+a)}{b^2}=\frac{2dax}{b}=\frac{4d^2x}{b^2}.
+\]
+Multiplication by $x$ gives the curve equation. Finally, positive rank gives a point of infinite order by the Mordell--Weil theorem. It cannot be the identity at infinity. If its ordinate were zero it would equal its inverse $(x,-y)$ and be killed by $2$, a contradiction.
+\end{proof}
+
+Let $N_d$ be the conductor of $E_d$. In the normalisation of~\cite[\S1.1]{OAI}, modularity gives an entire continuation $L(E_d,s)$ and the following identities on $0<\Re s<2$:
+\begin{equation}\label{eq:FE}
+ \Lambda_d(s)=N_d^{s/2}(2\pi)^{-s}\Gamma(s)L(E_d,s),\qquad
+ \Lambda_d(s)=w_d\Lambda_d(2-s).
+\end{equation}
+On this strip both $\Gamma(s)$ and $\Gamma(2-s)$ are regular. At a pole of a gamma factor the completed function must instead be interpreted by analytic continuation.
+
+The quadratic twist $dY^2=X^3-X$ has the model $E_d$ under $(x,y)=(dX,d^2Y)$. For positive squarefree $d$, the Birch--Stephens computation~\cite{BirchStephens}, in the form recorded in~\cite[\S4.1, (19)]{Huang}, gives
+\begin{equation}\label{eq:sign}
+w_d=\begin{cases}
++1,&d\equiv1,2,3\pmod8,\\
+-1,&d\equiv5,6,7\pmod8.
+\end{cases}
+\end{equation}
+These are all the possibilities since $4\nmid d$.
+
+\begin{theorem}\label{thm:ack}
+\ackstatement
+\end{theorem}
+\begin{proof}
+Write $n=k^2d$ as in Lemma~\ref{lem:reduce}. Then $d\equiv n\pmod8$, so $w_d=-1$. At the fixed point of $s\mapsto2-s$, equation~\eqref{eq:FE} gives $\Lambda_d(1)=-\Lambda_d(1)$. Since $\Gamma(1)=1$, the factor $\sqrt{N_d}/(2\pi)$ is nonzero. Thus $L(E_d,1)=0$. The hypothesis supplies a point of infinite order in $E_d(\Q)$. Lemma~\ref{lem:point} gives a triangle of area $d$, and multiplying its three sides by $k$ gives area $n$.
+\end{proof}
+
+\begin{example}\label{ex:five}
+For $n=45=3^2\cdot5$ one may start with $(-4,6)\in E_5(\Q)$, since $(-4)^3-25(-4)=36$. Formula~\eqref{eq:sides} gives $(3/2,20/3,41/6)$. Multiplying by $3$ gives $(9/2,20,41/2)$, with
+\[
+ (9/2)^2+20^2=1681/4=(41/2)^2,\qquad (9/2)\cdot20/2=45.
+\]
+The negative abscissa explains the absolute values in~\eqref{eq:sides}.
+\end{example}
+
+\begin{corollary}[Consequence of {\cite[Theorem~1.3]{OAI}}]\label{cor:ack}
+Every positive integer $n\equiv5,6,7\pmod8$ is the area of a right triangle with positive rational sides.
+\end{corollary}
+\begin{proof}
+For each positive squarefree $d$, the nonzero discriminant in Lemma~\ref{lem:point} makes $E_d$ an elliptic curve over $\Q$. Write its Taylor expansion at the centre as $L(E_d,s)=\sum_{j\ge0} c_j(s-1)^j$. The cited theorem supplies $m$ independent rational points modulo torsion when $c_j=0$ for $0\le j<m$. At $m=1$ the sole condition is $c_0=L(E_d,1)=0$. A singleton independent modulo torsion consists of a point of infinite order. This is exactly the hypothesis of Theorem~\ref{thm:ack}, which therefore applies to the original $n$.
+\end{proof}
+
+Under the BSD rank equality~\cite[Theorem~1.1]{OAI}, the same conclusion follows from $\rank E_d(\Q)=\ord_{s=1} L(E_d,s)\ge1$ when the central value vanishes. No assertion about simplicity of the zero or the leading Taylor coefficient is needed.
+
+\section{The proof by counting representations}\label{sec:counts}
+For a positive squarefree integer $d$ and a positive integer $u$, put
+\[
+ (m,t)=\begin{cases}(d,2),&d\text{ odd},\\(d/2,4),&d\text{ even},\end{cases}
+ \quad \TF_u(d)=\{(x,y,z)\in\Z^3:x^2+ty^2+uz^2=m\}.
+\]
+Write $R_u(d)=\#\TF_u(d)$ for $u>0$. The coordinates are ordered and signed. These sets are finite since each squared coordinate is at most $m$. The direction of Tunnell's criterion needed here is the following implication, also stated in~\cite[Corollary~16.7, p.~891]{OAI}:
+\begin{equation}\label{eq:suff}
+ R_8(d)=2R_{32}(d)\quad\Longrightarrow\quad d\text{ is congruent}.
+\end{equation}
+The converse alone would not produce a triangle.
+
+\begin{lemma}\label{lem:empty}
+If $d\equiv5,6,7\pmod8$ and $8\mid u$, then $\TF_u(d)$ is empty.
+\end{lemma}
+\begin{proof}
+For $d\equiv5$ or $7\pmod8$ a representation would give $d\equiv x^2+2y^2\pmod8$. The two summands have residues in $\{0,1,4\}$ and $\{0,2\}$, respectively. Their sums lie in $\{0,1,2,3,4,6\}$.
+
+For $d=8j+6$ the right side is $m=4j+3$. Both $4y^2$ and $uz^2$ vanish modulo $4$, so $x^2\equiv3\pmod4$, an impossibility. Here $m$ is always $3$ modulo $4$, but need not be $3$ modulo $8$: for $d=14$ it is $7$.
+\end{proof}
+
+\begin{proof}[Second proof of Theorem~\ref{thm:ack}]
+We first derive~\eqref{eq:suff} under the hypothesis of Theorem~\ref{thm:ack}. Put
+\[
+ B(d)=\sum_{(x,y,z)\in\TF_8(d)}(-1)^z.
+\]
+The map $(x,y,z)\mapsto(x,y,2z)$ is a bijection from $\TF_{32}(d)$ onto the even-$z$ part of $\TF_8(d)$, with inverse given by halving the last coordinate. Therefore
+\begin{equation}\label{eq:balance}
+ B(d)=R_{32}(d)-\bigl(R_8(d)-R_{32}(d)\bigr)=2R_{32}(d)-R_8(d).
+\end{equation}
+To match the normalisation in~\cite[proof of Corollary~16.7]{OAI}, write $\theta_v(q)=\sum_{j\in\Z}q^{vj^2}$. Tunnell's formula~\cite[Theorem~3]{Tunnell} relates the vanishing of $L(E_d,1)$ to the vanishing of the coefficient of $q^m$ in
+$ q\prod_{j\ge1}(1-q^{8j})(1-q^{16j})\theta_t(q) $.
+By Jacobi's triple product, as in~\cite[p.~891]{OAI}, this series equals
+\[
+ \frac12\biggl(\sum_{\substack{x\in\Z\\x\ \mathrm{odd}}} q^{x^2}\biggr)\theta_t(q)
+              \bigl(2\theta_{32}(q)-\theta_8(q)\bigr).
+\]
+Squarefreeness makes $m$ odd even when $d$ is even. Thus every representation already has odd $x$. The even-$z$ terms in $\theta_8$ form $\theta_{32}$, so the coefficient is $B(d)/2$. In the even case the index is $m=d/2$ and the curve is $E_{2m}=E_d$, not $E_m$.
+
+If $R_8(d)=2R_{32}(d)$, then~\eqref{eq:balance} gives $B(d)=0$. Tunnell's central-value formula yields $L(E_d,1)=0$. By hypothesis there is a point of infinite order, so Lemma~\ref{lem:point} proves~\eqref{eq:suff}.
+
+Now write $n=k^2d$ as in Lemma~\ref{lem:reduce}. As in Conrad's Example~20~\cite{Conrad}, Lemma~\ref{lem:empty} applied with $u=8$ and $32$ gives $R_8(d)=R_{32}(d)=0$. Apply~\eqref{eq:suff} and multiply the sides by $k$.
+\end{proof}
+
+\section{What the Lean proofs check}\label{sec:lean}
+The downstream project uses Lean 4.36.0 and Mathlib revision \texttt{fc4f59e577fe}. Its script \texttt{prepare.py} extracts and adapts 38 modules from the Lean 4.37.0-rc1 project~\cite{Family}. The file \texttt{family.lock.json} records the source and port hashes, and \texttt{check.sh} replays the proofs and axiom checks. In the code, \texttt{ACK.Congruent} requires three positive rational sides and the exact area in Definition~\ref{def:cong}. For the group of rational points of $E_d$, we express infinite order of $P$ by injectivity of $a\mapsto aP$ on $\Z$.
+
+\paragraph{The family calculation.} We identify the Weierstrass model in the proof of Lemma~\ref{lem:point} with the model used in the analytic development of~\cite{Family}. We use its two theorems \texttt{ECN\_analytic} and \texttt{ECN\_even\_analytic}. For squarefree $d>0$ they give an entire $L$ that agrees with the curve's Dirichlet series on $\Re s>3/2$. In the completion $(A/(2\pi))^s\Gamma(s)L(s)$, their scales and signs are
+\[
+\begin{array}{c|c|c}
+ & A^2 & \text{sign} \\ \hline
+ d\text{ odd} & 32d^2 & \chi_4(d)\left(\frac{2}{d}\right) \\[2pt]
+ d=2m,\ m\text{ odd} & 64m^2 & \chi_4(m).
+\end{array}
+\]
+Here $\chi_4(r)=(-1)^{(r-1)/2}$ for odd $r$, and $\bigl(\frac{2}{d}\bigr)$ is the Jacobi symbol. Its value is $(-1)^{(d^2-1)/8}$, so the signs give exactly~\eqref{eq:sign}, including composite $d$. Since $A>0$, the power $(A/(2\pi))^s$ equals $(A^2)^{s/2}(2\pi)^{-s}$. Substitution of $2-s$ in the reflected equation gives~\eqref{eq:FE} with scale $A^2$ in place of $N_d$. The proof needs no separate identification of that scale with the minimal conductor.
+
+\paragraph{From a zero to rank.} The one-point input quantifies over every entire $L$ with the stated agreement; such a function is unique by the identity theorem. The rank formula, by contrast, gives a meromorphic $M$ agreeing with the same series there, with order at $1$ equal to the rank. The meromorphic identity theorem applied to $M-L$ on $\C$ identifies the functions on a punctured neighbourhood of $1$. Thus $L(1)=0$ implies that $M(s)\to0$ as $s\to1$ through $s\ne1$, so its order is positive. The assigned value $M(1)$ plays no role.
+
+\begin{center}\small
+\begin{tabular}{@{}lp{.57\linewidth}@{}}
+\toprule
+Theorem in \texttt{ACK} & Conclusion and external inputs\\\midrule
+\texttt{family\_equation} & Signed equation for squarefree $d>0$. No rank or analytic hypothesis.\\[3pt]
+\texttt{central\_zero} & Central vanishing for squarefree $d$ in the three classes. No rank or analytic hypothesis.\\[3pt]
+\texttt{ack\_from\_points} & The triangle, given only the one-point implication of Theorem~\ref{thm:ack}.\\[3pt]
+\texttt{ack\_from\_rank} & The triangle, given the rank formula for $E_d$ for all positive integers $d$.\\[3pt]
+\texttt{ack\_from\_universal} & The three positive sides and both identities, given the rank formula for all elliptic curves over $\Q$.\\\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Scope.} The code checks both triangle constructions, the squarefree reduction, the local obstructions and~\eqref{eq:balance}. The counting proof still takes the implication $B(d)=0\Rightarrow L(E_d,1)=0$ as an input. The preprint theorem used in Corollary~\ref{cor:ack} is a citation in the written proof. In this downstream project the rank formula remains a parameter of \texttt{ack\_from\_universal}. The points $(-4,6)$, $(12,36)$ and $(25,120)$ on $E_5,E_6,E_7$, respectively, certify all areas $5k^2,6k^2,7k^2$ for positive integers $k$ without any analytic input.
+
+\section*{Acknowledgements}
+The author thanks the contributors to~\cite{Family} for making their formal proofs available, and GFRIEND for the music and encouragement that accompanied this work.
+\begin{thebibliography}{9}\small
+\bibitem{ACK} R. Alter, T. B. Curtz and K. K. Kubota, Remarks and results on congruent numbers, \emph{Proceedings of the Third Southeastern Conference on Combinatorics, Graph Theory and Computing}, Florida Atlantic University, Boca Raton, 1972, 27--35.
+\bibitem{BirchStephens} B. J. Birch and N. M. Stephens, The parity of the rank of the Mordell-Weil group, \emph{Topology} \textbf{5} (1966), 295--299. \href{https://doi.org/10.1016/0040-9383(66)90021-8}{doi:10.1016/0040-9383(66)90021-8}.
+\bibitem{Conrad} K. Conrad, \href{https://kconrad.math.uconn.edu/articles/congruentnumber.pdf}{The congruent number problem}, \emph{The Harvard College Mathematics Review} \textbf{2} (2008), no.~2, 58--74.
+\bibitem{Huang} Z. Huang, Rational points on elliptic K3 surfaces of quadratic twist type, \href{https://arxiv.org/abs/1806.07869v5}{arXiv:1806.07869v5}, 2020.
+\bibitem{OAI} OpenAI, \href{https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf}{On the Birch and Swinnerton-Dyer Conjecture for elliptic curves over $\Q$}, preprint, 19 December 2026, revision \texttt{25d68c071b48}, Theorems~1.1 and~1.3, Corollary~16.7.
+\bibitem{Stephens} N. M. Stephens, Congruence properties of congruent numbers, \emph{Bull. London Math. Soc.} \textbf{7} (1975), 182--184. \href{https://doi.org/10.1112/blms/7.2.182}{doi:10.1112/blms/7.2.182}.
+\bibitem{Family} \texttt{tenryu0731} and contributors, \href{https://github.com/tenryu0731/bsd/tree/6bf1b08eab72e637d0e0411800331673cb6b8caa}{\texttt{bsd}}, Lean source, revision \texttt{6bf1b08eab72}, \texttt{BSDTrackA} and \texttt{BsdB}, 2026.
+\bibitem{Tunnell} J. B. Tunnell, A classical Diophantine problem and modular forms of weight $3/2$, \emph{Invent. Math.} \textbf{72} (1983), 323--334. \href{https://doi.org/10.1007/BF01389327}{doi:10.1007/BF01389327}.
+\end{thebibliography}
+\end{document}

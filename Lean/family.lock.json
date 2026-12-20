@@ -1,0 +1,541 @@
+{
+  "repository": "tenryu0731/bsd",
+  "commit": "6bf1b08eab72e637d0e0411800331673cb6b8caa",
+  "files": {
+    "BSDTrackA/BSDFamily.lean": {
+      "src": "trackA/BSDTrackA/BSDFamily.lean",
+      "sha256": "eb5b0e6e060626c98084b502baef572043c5345354ab3a517159e6c8c9689d31",
+      "port_sha256": "5038e0268cf6fc050cc1fff7fc9b02e7d9969d25914f323e7244b9df8841ecca",
+      "lines": [
+        [
+          1,
+          2
+        ],
+        [
+          22,
+          73
+        ],
+        [
+          104,
+          104
+        ]
+      ]
+    },
+    "BSDTrackA/BSDFamilyEven.lean": {
+      "src": "trackA/BSDTrackA/BSDFamilyEven.lean",
+      "sha256": "66f68ebc595601587f1955e50d350994af26313641242fbd37d2956df708b586",
+      "port_sha256": "55bf46dbbdb447eae641c8e5b29c323009cc7838a8b00e97a1fc60e4e5b82544",
+      "lines": [
+        "import BSDTrackA.BSDFamily\n",
+        [
+          1,
+          1
+        ],
+        [
+          19,
+          73
+        ],
+        [
+          147,
+          147
+        ]
+      ]
+    },
+    "BSDTrackA/CM32Coeff.lean": {
+      "src": "trackA/BSDTrackA/CM32Coeff.lean",
+      "sha256": "81e0e653d69841514e9b0fcd21163b92bbca9d6335353df158058baf72f27c62",
+      "port_sha256": "81e0e653d69841514e9b0fcd21163b92bbca9d6335353df158058baf72f27c62",
+      "lines": [
+        [
+          1,
+          111
+        ]
+      ]
+    },
+    "BSDTrackA/CM32Dirichlet.lean": {
+      "src": "trackA/BSDTrackA/CM32Dirichlet.lean",
+      "sha256": "c8fe0dc0fbc0a6760ee01ccc1d1fd8e3f19527d13e809b29ca92e5128db50c6e",
+      "port_sha256": "c8fe0dc0fbc0a6760ee01ccc1d1fd8e3f19527d13e809b29ca92e5128db50c6e",
+      "lines": [
+        [
+          1,
+          141
+        ]
+      ]
+    },
+    "BSDTrackA/CM32FE.lean": {
+      "src": "trackA/BSDTrackA/CM32FE.lean",
+      "sha256": "3dddc77e09fea683d69bbbe6800788d46eb10e02c97e9a0ddc8ce96b7a5c9ef0",
+      "port_sha256": "3dddc77e09fea683d69bbbe6800788d46eb10e02c97e9a0ddc8ce96b7a5c9ef0",
+      "lines": [
+        [
+          1,
+          190
+        ]
+      ]
+    },
+    "BSDTrackA/CM32Gauss.lean": {
+      "src": "trackA/BSDTrackA/CM32Gauss.lean",
+      "sha256": "189661b6bae0577d1bc3cbaf0464712a0a0104a53309615e7bcdacce4f72db08",
+      "port_sha256": "189661b6bae0577d1bc3cbaf0464712a0a0104a53309615e7bcdacce4f72db08",
+      "lines": [
+        [
+          1,
+          162
+        ]
+      ]
+    },
+    "BSDTrackA/CM32Hecke.lean": {
+      "src": "trackA/BSDTrackA/CM32Hecke.lean",
+      "sha256": "9d1605546efbfcd5c36a49be0a48c39b5a7c10bf4e1603efb8a636f93681aeb3",
+      "port_sha256": "9d1605546efbfcd5c36a49be0a48c39b5a7c10bf4e1603efb8a636f93681aeb3",
+      "lines": [
+        [
+          1,
+          460
+        ]
+      ]
+    },
+    "BSDTrackA/CM32Pos.lean": {
+      "src": "trackA/BSDTrackA/CM32Pos.lean",
+      "sha256": "bec71d5fa2cb22c518138ffc64cd90af279838e0d6e75da459c14734cb0a8629",
+      "port_sha256": "a6c5ad352d219f4df14e77893b8e3ba5365a0903670062efa5dc711bff609519",
+      "lines": [
+        [
+          1,
+          117
+        ]
+      ]
+    },
+    "BSDTrackA/CM32Product.lean": {
+      "src": "trackA/BSDTrackA/CM32Product.lean",
+      "sha256": "a595ead2561ba3fc4bccbb4c7c4ee27fcbafd5f544308d90b6d93277b710b5d6",
+      "port_sha256": "a595ead2561ba3fc4bccbb4c7c4ee27fcbafd5f544308d90b6d93277b710b5d6",
+      "lines": [
+        [
+          1,
+          226
+        ]
+      ]
+    },
+    "BSDTrackA/CM32Theta.lean": {
+      "src": "trackA/BSDTrackA/CM32Theta.lean",
+      "sha256": "a018e9bc755a2e895a89a900d49d21670d9dbb9ee2e353b17701065e2308185a",
+      "port_sha256": "772edcedac27af4d0327e98b7a7bddaa71ac8c48c5c2179bc710a27e102d4151",
+      "lines": [
+        [
+          1,
+          131
+        ]
+      ]
+    },
+    "BSDTrackA/CM64Coeff.lean": {
+      "src": "trackA/BSDTrackA/CM64Coeff.lean",
+      "sha256": "16e5fb56b82c2cdad94ad39d130ffb00cf014264ce6b0a4b2d06b523271479fb",
+      "port_sha256": "16e5fb56b82c2cdad94ad39d130ffb00cf014264ce6b0a4b2d06b523271479fb",
+      "lines": [
+        [
+          1,
+          246
+        ]
+      ]
+    },
+    "BSDTrackA/CM64FE.lean": {
+      "src": "trackA/BSDTrackA/CM64FE.lean",
+      "sha256": "a54c83251d0332d309b0c69eb184e76eeacb563f8c2a65a5b80c8c13dd38a0ee",
+      "port_sha256": "a54c83251d0332d309b0c69eb184e76eeacb563f8c2a65a5b80c8c13dd38a0ee",
+      "lines": [
+        [
+          1,
+          195
+        ]
+      ]
+    },
+    "BSDTrackA/EigenTwist.lean": {
+      "src": "trackA/BSDTrackA/EigenTwist.lean",
+      "sha256": "27595f55a163cf3ebceec7632f8123feddb6a5b8f08c6fe2ab63c5e429e16b1f",
+      "port_sha256": "27595f55a163cf3ebceec7632f8123feddb6a5b8f08c6fe2ab63c5e429e16b1f",
+      "lines": [
+        [
+          1,
+          148
+        ]
+      ]
+    },
+    "BSDTrackA/FamilyCoeff.lean": {
+      "src": "trackA/BSDTrackA/FamilyCoeff.lean",
+      "sha256": "b648f21055f60d9aed8c5bf6169a45285b8cb046213154f212065edd49ffce43",
+      "port_sha256": "b648f21055f60d9aed8c5bf6169a45285b8cb046213154f212065edd49ffce43",
+      "lines": [
+        [
+          1,
+          104
+        ]
+      ]
+    },
+    "BSDTrackA/FamilyDual.lean": {
+      "src": "trackA/BSDTrackA/FamilyDual.lean",
+      "sha256": "322c8b236867085e0c466bce4769ee0e8aeb5a7e473136964e47a73806ec8247",
+      "port_sha256": "a3d83ecc8daafed6bb2e1e36b848bed95e3215bad915713ef5e039694c330fd1",
+      "lines": [
+        [
+          1,
+          81
+        ]
+      ]
+    },
+    "BSDTrackA/FamilyEven.lean": {
+      "src": "trackA/BSDTrackA/FamilyEven.lean",
+      "sha256": "8910d6d2352ce1810f43eb34b20d4555fdcc904f4276865228c35aee851806b3",
+      "port_sha256": "92839cdb38b2dc23056d3cdf409115ba040375bc165c0a217add14c6cf6b8989",
+      "lines": [
+        [
+          1,
+          321
+        ]
+      ]
+    },
+    "BSDTrackA/FamilyEvenCoeff.lean": {
+      "src": "trackA/BSDTrackA/FamilyEvenCoeff.lean",
+      "sha256": "daaefd10e2977cfab6574e172f3dda4f8a2733a7d7b5b43adf71b98aabe8a1ea",
+      "port_sha256": "daaefd10e2977cfab6574e172f3dda4f8a2733a7d7b5b43adf71b98aabe8a1ea",
+      "lines": [
+        [
+          1,
+          115
+        ]
+      ]
+    },
+    "BSDTrackA/FamilyEvenL.lean": {
+      "src": "trackA/BSDTrackA/FamilyEvenL.lean",
+      "sha256": "c6f97be8130561f7d8718b5566757d7b0ffaa422f3d06529076bb32e35dc6f45",
+      "port_sha256": "c6f97be8130561f7d8718b5566757d7b0ffaa422f3d06529076bb32e35dc6f45",
+      "lines": [
+        [
+          1,
+          249
+        ]
+      ]
+    },
+    "BSDTrackA/FamilyEvenTab.lean": {
+      "src": "trackA/BSDTrackA/FamilyEvenTab.lean",
+      "sha256": "815d5cdd842014ad63b6e2961985528ff63e03a8d6c881f72caca4ca2fb0f3fc",
+      "port_sha256": "815d5cdd842014ad63b6e2961985528ff63e03a8d6c881f72caca4ca2fb0f3fc",
+      "lines": [
+        [
+          1,
+          52
+        ]
+      ]
+    },
+    "BSDTrackA/FamilyFE.lean": {
+      "src": "trackA/BSDTrackA/FamilyFE.lean",
+      "sha256": "220d2618ac2bde68b43723979c081be4272257385f035dffacfd4f4344084cae",
+      "port_sha256": "220d2618ac2bde68b43723979c081be4272257385f035dffacfd4f4344084cae",
+      "lines": [
+        [
+          1,
+          164
+        ]
+      ]
+    },
+    "BSDTrackA/FamilyL.lean": {
+      "src": "trackA/BSDTrackA/FamilyL.lean",
+      "sha256": "56049a85dd9f5338baf9623cc105fa6d48103e36a9120a65b3f95616a057f576",
+      "port_sha256": "56049a85dd9f5338baf9623cc105fa6d48103e36a9120a65b3f95616a057f576",
+      "lines": [
+        [
+          1,
+          259
+        ]
+      ]
+    },
+    "BSDTrackA/FamilySymm.lean": {
+      "src": "trackA/BSDTrackA/FamilySymm.lean",
+      "sha256": "ecb7b31eeb37483f21d3e033d8eb1edc3725751a8bb199b78fb0fe99d9cf68fe",
+      "port_sha256": "ecb7b31eeb37483f21d3e033d8eb1edc3725751a8bb199b78fb0fe99d9cf68fe",
+      "lines": [
+        [
+          1,
+          208
+        ]
+      ]
+    },
+    "BSDTrackA/ThetaZMod.lean": {
+      "src": "trackA/BSDTrackA/ThetaZMod.lean",
+      "sha256": "1391ae0e7ee009fae5f5395783353e74a7bd1ff27482badf2b43b6adba0bd849",
+      "port_sha256": "1391ae0e7ee009fae5f5395783353e74a7bd1ff27482badf2b43b6adba0bd849",
+      "lines": [
+        [
+          1,
+          268
+        ]
+      ]
+    },
+    "BSDTrackA/TwistCRT.lean": {
+      "src": "trackA/BSDTrackA/TwistCRT.lean",
+      "sha256": "d3864835ee364525fdc045b86edf0ad863e163b0010c49cf4848a50b46a7d1ce",
+      "port_sha256": "d3864835ee364525fdc045b86edf0ad863e163b0010c49cf4848a50b46a7d1ce",
+      "lines": [
+        [
+          1,
+          162
+        ]
+      ]
+    },
+    "BsdB/CNCoeff.lean": {
+      "src": "trackB/BsdB/CNCoeff.lean",
+      "sha256": "cf6b11ea7569f9560b26e2f8e961f0596e57a64a9e6313d6fa0cb56760e369f0",
+      "port_sha256": "cf6b11ea7569f9560b26e2f8e961f0596e57a64a9e6313d6fa0cb56760e369f0",
+      "lines": [
+        [
+          1,
+          315
+        ]
+      ]
+    },
+    "BsdB/E1Coeff.lean": {
+      "src": "trackB/BsdB/E1Coeff.lean",
+      "sha256": "638c7ea58c2c703c0645c1f0340d80173156ff5b27b1509e87763b0ced177c7e",
+      "port_sha256": "e2cb512da8b9632c01b6e867769c9b39e0e746c967b61a1dc53228891be94989",
+      "lines": [
+        [
+          1,
+          3
+        ],
+        "/-! Generic Dirichlet coefficients of a Weierstrass curve over the rationals. -/\n",
+        [
+          16,
+          22
+        ],
+        [
+          119,
+          170
+        ],
+        [
+          267,
+          267
+        ]
+      ]
+    },
+    "BsdB/E36Coeff.lean": {
+      "src": "trackB/BsdB/E36Coeff.lean",
+      "sha256": "8de6593f15bd293c9409b3a3d3ecbef8e3433c3283e28a069ea42685517e8f33",
+      "port_sha256": "fdcf9141e7932ea17945d7d21fb080727cf6933c662b79ada437b32aa1c2dc8b",
+      "lines": [
+        [
+          2,
+          3
+        ],
+        [
+          5,
+          5
+        ],
+        "/-! Valuation and power-series lemmas for the congruent-number family. -/\n",
+        [
+          16,
+          24
+        ],
+        [
+          99,
+          99
+        ],
+        [
+          120,
+          131
+        ],
+        [
+          196,
+          200
+        ],
+        [
+          255,
+          264
+        ],
+        [
+          340,
+          340
+        ]
+      ]
+    },
+    "BsdB/EightDvd.lean": {
+      "src": "trackB/BsdB/EightDvd.lean",
+      "sha256": "131cfd08e8f3244e85d2a780d695b09bdd915f8ac5aa70a9104b713930ff8a37",
+      "port_sha256": "131cfd08e8f3244e85d2a780d695b09bdd915f8ac5aa70a9104b713930ff8a37",
+      "lines": [
+        [
+          1,
+          162
+        ]
+      ]
+    },
+    "BsdB/Gauss.lean": {
+      "src": "trackB/BsdB/Gauss.lean",
+      "sha256": "4519512783b1b70f39abe68dcf64a70e10150068f15a686b700154556173e0ee",
+      "port_sha256": "4519512783b1b70f39abe68dcf64a70e10150068f15a686b700154556173e0ee",
+      "lines": [
+        [
+          1,
+          164
+        ]
+      ]
+    },
+    "BsdB/Jacobsthal.lean": {
+      "src": "trackB/BsdB/Jacobsthal.lean",
+      "sha256": "3ad5c995ba7d4736f79e03ac13c252e061e15aa648acba3296ce88fed307ffbd",
+      "port_sha256": "3ad5c995ba7d4736f79e03ac13c252e061e15aa648acba3296ce88fed307ffbd",
+      "lines": [
+        [
+          1,
+          176
+        ]
+      ]
+    },
+    "BsdB/LFunctionCoeff.lean": {
+      "src": "trackB/BsdB/LFunctionCoeff.lean",
+      "sha256": "578e0ac1a2ba68d07a46ce1c75ab71546daf33bc649ab33ebb69b2e419b7f14c",
+      "port_sha256": "de2896ab0e66c7e459327ec5d3c47d08f9ec21d71aeba598069f43f813fa3bce",
+      "lines": [
+        [
+          1,
+          2
+        ],
+        "/-! Quadratic recurrences and coefficient extraction in Euler products. -/\n",
+        [
+          10,
+          136
+        ],
+        [
+          278,
+          278
+        ]
+      ]
+    },
+    "BsdB/LocalFactor.lean": {
+      "src": "trackB/BsdB/LocalFactor.lean",
+      "sha256": "385fc460b6c6fc55241612c10c4b30bcfeec707245e776de9616182ce34acab5",
+      "port_sha256": "c71fea6bdb1e96e7ae4f75772a64db184366ab7441687f100b4170a3da86b379",
+      "lines": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          4
+        ],
+        "/-! Good-reduction factors for general Weierstrass models and for `Ecx`. -/\n",
+        [
+          14,
+          193
+        ],
+        [
+          230,
+          230
+        ]
+      ]
+    },
+    "BsdB/LocalFactorBad.lean": {
+      "src": "trackB/BsdB/LocalFactorBad.lean",
+      "sha256": "76e87dcd5599b4925ef595710784c376c23e3a401847bd614e3a2a8f55d9c405",
+      "port_sha256": "76e87dcd5599b4925ef595710784c376c23e3a401847bd614e3a2a8f55d9c405",
+      "lines": [
+        [
+          1,
+          101
+        ]
+      ]
+    },
+    "BsdB/LocalFactorOne.lean": {
+      "src": "trackB/BsdB/LocalFactorOne.lean",
+      "sha256": "aed8c2790cf975bcbe0b2e90bbc27283f70651a4d4ba2492df7a58890bd4f0f0",
+      "port_sha256": "8fdefabcb65ac827bcb5251dbf0cadb5fc7cab3933794c0dedd6a8b77ed539c5",
+      "lines": [
+        [
+          1,
+          3
+        ],
+        "/-! Transport of point counts along field isomorphisms. -/\n",
+        [
+          9,
+          38
+        ],
+        [
+          67,
+          67
+        ]
+      ]
+    },
+    "BsdB/LocalFactorTwo.lean": {
+      "src": "trackB/BsdB/LocalFactorTwo.lean",
+      "sha256": "0b2e531ef60b50617fdbe306908992b3430e7c3a32ccd00ebdec37e61fbba71d",
+      "port_sha256": "e49afa5cb9e71bf6ed79fc7364d19d0863e51c45d3d127582aee5707f5eadb0d",
+      "lines": [
+        [
+          1,
+          2
+        ],
+        "/-! The fourth invariant of `Ecx`. -/\n",
+        [
+          11,
+          23
+        ],
+        [
+          96,
+          96
+        ]
+      ]
+    },
+    "BsdB/PointCount.lean": {
+      "src": "trackB/BsdB/PointCount.lean",
+      "sha256": "6080698ab2cd0c001905da9b77d17aa0fb929a34d61dddea3cc7288ed2b2b159",
+      "port_sha256": "6080698ab2cd0c001905da9b77d17aa0fb929a34d61dddea3cc7288ed2b2b159",
+      "lines": [
+        [
+          1,
+          183
+        ]
+      ]
+    },
+    "BsdB/ResidueQ.lean": {
+      "src": "trackB/BsdB/ResidueQ.lean",
+      "sha256": "04d8006e98698cad2107656e1f6cdbfa7a6aad23ffdb5133afee19eae46789b8",
+      "port_sha256": "fa24d7f505e3ed5560a14ed56659a75c7b5b73fd6b634c15e51a5d5f86caf986",
+      "lines": [
+        [
+          1,
+          4
+        ],
+        "/-! Residue fields and uniformizers of the completions of the rationals. -/\n",
+        [
+          11,
+          49
+        ],
+        [
+          74,
+          74
+        ]
+      ]
+    },
+    "BsdB/SumSqUnique.lean": {
+      "src": "trackB/BsdB/SumSqUnique.lean",
+      "sha256": "6b16a12445959cd1557c7aaa0f387467d9b552c2099ac0e565d08ad1d850f16b",
+      "port_sha256": "5142338e0c35ffc17f6a71da7e9f24747c4a60d1fa2797fddbac8dc91210069f",
+      "lines": [
+        [
+          1,
+          11
+        ],
+        "\n/-! Uniqueness of the signed sum-of-squares representation used in the local factors. -/\n",
+        [
+          12,
+          91
+        ],
+        [
+          109,
+          109
+        ]
+      ]
+    }
+  }
+}

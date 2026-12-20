@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+.lake/
+*.olean*
+*.ilean
+*.ir
+*.ir.sig
+Paper/*.aux
+Paper/*.fdb_latexmk
+Paper/*.fls
+Paper/*.log
+Paper/*.out
+Paper/*.toc

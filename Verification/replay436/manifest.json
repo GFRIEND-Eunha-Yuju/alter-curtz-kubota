@@ -1,0 +1,399 @@
+{
+  "common": {
+    "allowlist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "declaration_axioms": {
+      "ACK.IsContinuation.eventuallyEq_nhdsNE": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.ack_from_points": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.ack_from_rank": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.ack_from_universal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.ack_of_bsd": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.ack_of_coefficient": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.ack_of_points": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.ack_of_tunnell": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.balance_eq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.central_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.completed_eq_ratio": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.congruent_five": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.congruent_iff_point": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.congruent_seven": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.congruent_six": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.counts_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.curve_elliptic": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.curve_eq_ecn": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.example_45": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.family_equation": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.infinite_of_rank": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.of_point": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.point_of_infinite": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.point_of_rank": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.points_of_bsd": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.rank_of_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.reduce_to_squarefree": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.reflected": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.residue_of_square": [
+        "propext",
+        "Quot.sound"
+      ],
+      "ACK.scale_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.sign_odd": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.sign_twice_odd": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.signed_sum_eq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.specialize_rank": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.sufficiency_of_bsd": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.sufficiency_of_points": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.three_families": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.triangle_of_points": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.triangle_of_zero": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.triples_empty": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.triples_finite": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "ACK.zero_of_sign": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "BSDTrackA.ECN_analytic": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "BSDTrackA.ECN_even_analytic": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "BsdB.LFunction_ECN_eq_of": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "lean_binary_sha256": "db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00",
+    "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "lean_version": "4.36.0",
+    "mathlib_pin": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "modules": [
+      "ACK",
+      "ACK.Analytic",
+      "ACK.Counts",
+      "ACK.Criterion",
+      "ACK.Curve",
+      "ACK.Examples",
+      "ACK.Functional",
+      "ACK.Main",
+      "ACK.Parity",
+      "ACK.Reduction",
+      "ACK.Triangle",
+      "BSDTrackA.BSDFamily",
+      "BSDTrackA.BSDFamilyEven",
+      "BSDTrackA.CM32Coeff",
+      "BSDTrackA.CM32Dirichlet",
+      "BSDTrackA.CM32FE",
+      "BSDTrackA.CM32Gauss",
+      "BSDTrackA.CM32Hecke",
+      "BSDTrackA.CM32Pos",
+      "BSDTrackA.CM32Product",
+      "BSDTrackA.CM32Theta",
+      "BSDTrackA.CM64Coeff",
+      "BSDTrackA.CM64FE",
+      "BSDTrackA.EigenTwist",
+      "BSDTrackA.FamilyCoeff",
+      "BSDTrackA.FamilyDual",
+      "BSDTrackA.FamilyEven",
+      "BSDTrackA.FamilyEvenCoeff",
+      "BSDTrackA.FamilyEvenL",
+      "BSDTrackA.FamilyEvenTab",
+      "BSDTrackA.FamilyFE",
+      "BSDTrackA.FamilyL",
+      "BSDTrackA.FamilySymm",
+      "BSDTrackA.ThetaZMod",
+      "BSDTrackA.TwistCRT",
+      "Bridge.Family",
+      "Bridge.Normalization",
+      "BsdB.CNCoeff",
+      "BsdB.E1Coeff",
+      "BsdB.E36Coeff",
+      "BsdB.EightDvd",
+      "BsdB.Gauss",
+      "BsdB.Jacobsthal",
+      "BsdB.LFunctionCoeff",
+      "BsdB.LocalFactor",
+      "BsdB.LocalFactorBad",
+      "BsdB.LocalFactorOne",
+      "BsdB.LocalFactorTwo",
+      "BsdB.PointCount",
+      "BsdB.ResidueQ",
+      "BsdB.SumSqUnique"
+    ],
+    "olean_sha256": {
+      "Mathlib/AlgebraicGeometry/EllipticCurve/LFunction.olean": "dc371994bafc344249f53c257f89f3b245b30ebe84f767ba4a6e8e7767c089e5",
+      "Mathlib/Analysis/SpecialFunctions/Gamma/Basic.olean": "d78b2cf962c5c5f661259c04967478b1b70f8759654e66c69c8431d306eee8f9",
+      "Mathlib/Data/Nat/Squarefree.olean": "46d97140586c5ca2e126c6447f80c4d697fc5c9510c02448b8558355a85ef21e"
+    },
+    "port_commit": "6bf1b08eab72e637d0e0411800331673cb6b8caa",
+    "port_sha256": {
+      "BSDTrackA/BSDFamily.lean": "5038e0268cf6fc050cc1fff7fc9b02e7d9969d25914f323e7244b9df8841ecca",
+      "BSDTrackA/BSDFamilyEven.lean": "55bf46dbbdb447eae641c8e5b29c323009cc7838a8b00e97a1fc60e4e5b82544",
+      "BSDTrackA/CM32Coeff.lean": "81e0e653d69841514e9b0fcd21163b92bbca9d6335353df158058baf72f27c62",
+      "BSDTrackA/CM32Dirichlet.lean": "c8fe0dc0fbc0a6760ee01ccc1d1fd8e3f19527d13e809b29ca92e5128db50c6e",
+      "BSDTrackA/CM32FE.lean": "3dddc77e09fea683d69bbbe6800788d46eb10e02c97e9a0ddc8ce96b7a5c9ef0",
+      "BSDTrackA/CM32Gauss.lean": "189661b6bae0577d1bc3cbaf0464712a0a0104a53309615e7bcdacce4f72db08",
+      "BSDTrackA/CM32Hecke.lean": "9d1605546efbfcd5c36a49be0a48c39b5a7c10bf4e1603efb8a636f93681aeb3",
+      "BSDTrackA/CM32Pos.lean": "a6c5ad352d219f4df14e77893b8e3ba5365a0903670062efa5dc711bff609519",
+      "BSDTrackA/CM32Product.lean": "a595ead2561ba3fc4bccbb4c7c4ee27fcbafd5f544308d90b6d93277b710b5d6",
+      "BSDTrackA/CM32Theta.lean": "772edcedac27af4d0327e98b7a7bddaa71ac8c48c5c2179bc710a27e102d4151",
+      "BSDTrackA/CM64Coeff.lean": "16e5fb56b82c2cdad94ad39d130ffb00cf014264ce6b0a4b2d06b523271479fb",
+      "BSDTrackA/CM64FE.lean": "a54c83251d0332d309b0c69eb184e76eeacb563f8c2a65a5b80c8c13dd38a0ee",
+      "BSDTrackA/EigenTwist.lean": "27595f55a163cf3ebceec7632f8123feddb6a5b8f08c6fe2ab63c5e429e16b1f",
+      "BSDTrackA/FamilyCoeff.lean": "b648f21055f60d9aed8c5bf6169a45285b8cb046213154f212065edd49ffce43",
+      "BSDTrackA/FamilyDual.lean": "a3d83ecc8daafed6bb2e1e36b848bed95e3215bad915713ef5e039694c330fd1",
+      "BSDTrackA/FamilyEven.lean": "92839cdb38b2dc23056d3cdf409115ba040375bc165c0a217add14c6cf6b8989",
+      "BSDTrackA/FamilyEvenCoeff.lean": "daaefd10e2977cfab6574e172f3dda4f8a2733a7d7b5b43adf71b98aabe8a1ea",
+      "BSDTrackA/FamilyEvenL.lean": "c6f97be8130561f7d8718b5566757d7b0ffaa422f3d06529076bb32e35dc6f45",
+      "BSDTrackA/FamilyEvenTab.lean": "815d5cdd842014ad63b6e2961985528ff63e03a8d6c881f72caca4ca2fb0f3fc",
+      "BSDTrackA/FamilyFE.lean": "220d2618ac2bde68b43723979c081be4272257385f035dffacfd4f4344084cae",
+      "BSDTrackA/FamilyL.lean": "56049a85dd9f5338baf9623cc105fa6d48103e36a9120a65b3f95616a057f576",
+      "BSDTrackA/FamilySymm.lean": "ecb7b31eeb37483f21d3e033d8eb1edc3725751a8bb199b78fb0fe99d9cf68fe",
+      "BSDTrackA/ThetaZMod.lean": "1391ae0e7ee009fae5f5395783353e74a7bd1ff27482badf2b43b6adba0bd849",
+      "BSDTrackA/TwistCRT.lean": "d3864835ee364525fdc045b86edf0ad863e163b0010c49cf4848a50b46a7d1ce",
+      "BsdB/CNCoeff.lean": "cf6b11ea7569f9560b26e2f8e961f0596e57a64a9e6313d6fa0cb56760e369f0",
+      "BsdB/E1Coeff.lean": "e2cb512da8b9632c01b6e867769c9b39e0e746c967b61a1dc53228891be94989",
+      "BsdB/E36Coeff.lean": "fdcf9141e7932ea17945d7d21fb080727cf6933c662b79ada437b32aa1c2dc8b",
+      "BsdB/EightDvd.lean": "131cfd08e8f3244e85d2a780d695b09bdd915f8ac5aa70a9104b713930ff8a37",
+      "BsdB/Gauss.lean": "4519512783b1b70f39abe68dcf64a70e10150068f15a686b700154556173e0ee",
+      "BsdB/Jacobsthal.lean": "3ad5c995ba7d4736f79e03ac13c252e061e15aa648acba3296ce88fed307ffbd",
+      "BsdB/LFunctionCoeff.lean": "de2896ab0e66c7e459327ec5d3c47d08f9ec21d71aeba598069f43f813fa3bce",
+      "BsdB/LocalFactor.lean": "c71fea6bdb1e96e7ae4f75772a64db184366ab7441687f100b4170a3da86b379",
+      "BsdB/LocalFactorBad.lean": "76e87dcd5599b4925ef595710784c376c23e3a401847bd614e3a2a8f55d9c405",
+      "BsdB/LocalFactorOne.lean": "8fdefabcb65ac827bcb5251dbf0cadb5fc7cab3933794c0dedd6a8b77ed539c5",
+      "BsdB/LocalFactorTwo.lean": "e49afa5cb9e71bf6ed79fc7364d19d0863e51c45d3d127582aee5707f5eadb0d",
+      "BsdB/PointCount.lean": "6080698ab2cd0c001905da9b77d17aa0fb929a34d61dddea3cc7288ed2b2b159",
+      "BsdB/ResidueQ.lean": "fa24d7f505e3ed5560a14ed56659a75c7b5b73fd6b634c15e51a5d5f86caf986",
+      "BsdB/SumSqUnique.lean": "5142338e0c35ffc17f6a71da7e9f24747c4a60d1fa2797fddbac8dc91210069f"
+    },
+    "printed_audit_sha256": "bd6cb20ef2e6e32d4e66264e0e65730ad01938cb667ca6f4ff0aad34faf2cc63",
+    "project_sha256": {
+      "ACK.lean": "c8433d72ba5f69199e9c9eccc4a614e53d01f40dbea617b80d2ad81bb0e76ea2",
+      "ACK/Analytic.lean": "2c783d4f0c3b9f9ff16e225fb816acdb92566a658f87ce2314fdf162ad6f48e4",
+      "ACK/Counts.lean": "c7f50d32e56f4fdbcdf9ce84b3d0bfe2a30ca41e6a36b42cea76d5408d0041ba",
+      "ACK/Criterion.lean": "68aada9fe812c27a0192307076896452d6c4990b99965e5860734f3fd9e5de6a",
+      "ACK/Curve.lean": "2cab213ebcd6877505206f89729eb8942264666ef32d0757d93d11a291618833",
+      "ACK/Examples.lean": "d752a67afa68834276c68d5ba84e234185b8a447532b342d7ad3ca7b2d7b97cc",
+      "ACK/Functional.lean": "582d1fad8d1cdc0b24a1fb41130e919b98b346f20cfd4de67563385937b904b2",
+      "ACK/Main.lean": "39ea2003b6074d3bd4c89dae53352d404da0520485b5d131609fc6d382e8075d",
+      "ACK/Parity.lean": "ad38623965418975bcb52eae45c1f9cec6461fa02c20ca214322e2309935d90c",
+      "ACK/Reduction.lean": "096a40b0fdb01101abeb76101a0066cfd387c879b8158b67cb9a6a5c79f6f32c",
+      "ACK/Triangle.lean": "b00958e7c48d2733f47b29147fbca20b6424d3ecabeff15e2e4ca476861f6580",
+      "Audit.lean": "50835fcb4975a45cc750216b3ee2b0c63a7daddb3fd610b1a77d731dd3147b7d",
+      "Bridge/Family.lean": "e0974c3eeeb8e506e6d02edc34e545dcce2f51ab3fa78d37af21bbae38a39035",
+      "Bridge/Normalization.lean": "bb463bbaf8631436d2c3183488a3befb13bfaba0c8bb3179d4f6f1805780c115",
+      "audit.py": "f9b7c1d70df40ea3743ad1f21866a8bdf45dacc9557d77d1a691b234d4ca52e5",
+      "build.py": "6287d92459d84ff8a405f879ee14ce38dad9afd7c479c7b5a8ff828dd68565da",
+      "check.sh": "a72b3505f74627aea6dd1098877b93f92bf9e8c14c62da192bd37bceab6d75f7",
+      "family.lock.json": "68ac49676e803951d77c761fd4a97587642820423b96dddb7cbdf3c505bcfd87",
+      "lake-manifest.json": "3ea38f94af6cd5362a05d63b4cda1b95fb748a0be06e8e8fe826b0008f0b91bd",
+      "lakefile.toml": "bc2d96822d64b9676e32e78b3b2428521ef8f40a417a539e1453a878a0c71df5",
+      "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "prepare.py": "8b4ca1940f40f13a4f05796965d2e4f8c833237f05717aecba91a7e98466673c"
+    }
+  },
+  "conditional": true,
+  "counts": {
+    "audit_sources": 1,
+    "declarations": 45,
+    "local_module_sources": 13,
+    "modules": 51,
+    "olean_samples": 3,
+    "ported_sources": 38,
+    "project_support_files": 8,
+    "runs": 4
+  },
+  "explicit_input": "ACK.ack_from_universal: bsd (universal weak BSD rank formula)",
+  "runs": {
+    "run-A.log": {
+      "mathlib_evidence": "git-head-and-cache",
+      "mathlib_head": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "sanitized_sha256": "2ab0b41d6418bfee6d0186d7613e28402a2c9ca9d43935633df3e63bc3b7504c"
+    },
+    "run-B.log": {
+      "mathlib_evidence": "cache-only",
+      "mathlib_head": null,
+      "sanitized_sha256": "30dbb72eda62fdd42524003d0442c26e591934e6f7080597247c7826e6267f32"
+    },
+    "run-C.log": {
+      "mathlib_evidence": "git-head-and-cache",
+      "mathlib_head": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "sanitized_sha256": "ff91a75971a3df8ad2bea44fb1d488f00803cec79da4d9d652db85d2447f9220"
+    },
+    "run-D.log": {
+      "mathlib_evidence": "git-head-and-cache",
+      "mathlib_head": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "sanitized_sha256": "048ee0c986127811ffcb9e9bfed4185306b0dd58d85ef99515190fb04a3d34d2"
+    }
+  },
+  "schema": "ack-replay-436/v1",
+  "scope": "transcript comparison only"
+}
